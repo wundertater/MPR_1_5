@@ -1,0 +1,368 @@
+{
+  "hard-bbh30": {
+    "index": 30,
+    "source_sha256": "c9d5a6433c9b78256422a15c78463949c8bec8d85607aa28b52d7234ad4a8595",
+    "published_target": 5,
+    "distractor": -1
+  },
+  "hard-order1": {
+    "solutions": 1,
+    "order": "GCBAFED",
+    "wrong_order": "CBAFEGD",
+    "permutations_checked": 5040
+  },
+  "hard-lru1": {
+    "trace": [
+      "C",
+      "A",
+      "F",
+      "F",
+      "F",
+      "C",
+      "A",
+      "F",
+      "D",
+      "E",
+      "A",
+      "A",
+      "C",
+      "E",
+      "D",
+      "E",
+      "C",
+      "D"
+    ],
+    "capacity": 3,
+    "oracle": [
+      8,
+      "ECD"
+    ],
+    "fifo": [
+      9,
+      "CDE"
+    ]
+  },
+  "hard-intervals": {
+    "checks": 32,
+    "wrong_failures": 18,
+    "counterexample": [
+      [
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ]
+      ],
+      7,
+      4
+    ]
+  },
+  "hard-bbh161": {
+    "index": 161,
+    "source_sha256": "c9d5a6433c9b78256422a15c78463949c8bec8d85607aa28b52d7234ad4a8595",
+    "published_target": -25,
+    "distractor": -9
+  },
+  "hard-order2": {
+    "solutions": 1,
+    "order": "DAFCBGE",
+    "wrong_order": "EGDAFCB",
+    "permutations_checked": 5040
+  },
+  "hard-lru2": {
+    "trace": [
+      "C",
+      "A",
+      "F",
+      "F",
+      "E",
+      "C",
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "E",
+      "D",
+      "A",
+      "F",
+      "F",
+      "A",
+      "C",
+      "A"
+    ],
+    "capacity": 4,
+    "oracle": [
+      10,
+      "DFCA"
+    ],
+    "fifo": [
+      9,
+      "DAFC"
+    ]
+  },
+  "hard-subarrays": {
+    "checks": 605,
+    "wrong_failures": 120,
+    "counterexample": [
+      [
+        [
+          -1
+        ],
+        0
+      ],
+      0,
+      1
+    ]
+  },
+  "hard-bbh20": {
+    "index": 20,
+    "source_sha256": "c9d5a6433c9b78256422a15c78463949c8bec8d85607aa28b52d7234ad4a8595",
+    "published_target": -1,
+    "distractor": -13
+  },
+  "hard-order3": {
+    "solutions": 1,
+    "order": "BFCEDGA",
+    "wrong_order": "BFCEAGD",
+    "permutations_checked": 5040
+  },
+  "hard-lru3": {
+    "trace": [
+      "D",
+      "C",
+      "F",
+      "D",
+      "E",
+      "B",
+      "F",
+      "B",
+      "D",
+      "A",
+      "A",
+      "E",
+      "F",
+      "E",
+      "F",
+      "C",
+      "D",
+      "D",
+      "B",
+      "C"
+    ],
+    "capacity": 3,
+    "oracle": [
+      13,
+      "DBC"
+    ],
+    "fifo": [
+      12,
+      "CDB"
+    ]
+  },
+  "hard-coins": {
+    "checks": 33,
+    "wrong_failures": 24,
+    "counterexample": [
+      [
+        [
+          1,
+          2
+        ],
+        2
+      ],
+      2,
+      1
+    ]
+  },
+  "hard-bbh240": {
+    "index": 240,
+    "source_sha256": "c9d5a6433c9b78256422a15c78463949c8bec8d85607aa28b52d7234ad4a8595",
+    "published_target": 44,
+    "distractor": 32
+  },
+  "hard-order4": {
+    "solutions": 1,
+    "order": "FBACGDE",
+    "wrong_order": "FBACDGE",
+    "permutations_checked": 5040
+  },
+  "hard-lru4": {
+    "trace": [
+      "B",
+      "A",
+      "D",
+      "B",
+      "F",
+      "B",
+      "E",
+      "A",
+      "C",
+      "F",
+      "A",
+      "C",
+      "A",
+      "A",
+      "D",
+      "B",
+      "E",
+      "F",
+      "D",
+      "A",
+      "C"
+    ],
+    "capacity": 4,
+    "oracle": [
+      14,
+      "FDAC"
+    ],
+    "fifo": [
+      13,
+      "EFAC"
+    ]
+  },
+  "hard-rotation": {
+    "checks": 121,
+    "wrong_failures": 17,
+    "counterexample": [
+      [
+        [
+          -1,
+          1,
+          0
+        ]
+      ],
+      false,
+      true
+    ]
+  },
+  "hard-bbh148": {
+    "index": 148,
+    "source_sha256": "c9d5a6433c9b78256422a15c78463949c8bec8d85607aa28b52d7234ad4a8595",
+    "published_target": 18,
+    "distractor": 46
+  },
+  "hard-order5": {
+    "solutions": 1,
+    "order": "CFEDABG",
+    "wrong_order": "FCEDABG",
+    "permutations_checked": 5040
+  },
+  "hard-lru5": {
+    "trace": [
+      "F",
+      "D",
+      "D",
+      "C",
+      "B",
+      "C",
+      "D",
+      "F",
+      "B",
+      "C",
+      "C",
+      "E",
+      "E",
+      "F",
+      "A",
+      "B",
+      "A",
+      "E",
+      "E",
+      "E",
+      "B",
+      "B"
+    ],
+    "capacity": 3,
+    "oracle": [
+      12,
+      "AEB"
+    ],
+    "fifo": [
+      8,
+      "EAB"
+    ]
+  },
+  "hard-edit": {
+    "checks": 225,
+    "wrong_failures": 118,
+    "counterexample": [
+      [
+        "a",
+        "aa"
+      ],
+      1,
+      0
+    ]
+  },
+  "hard-bbh151": {
+    "index": 151,
+    "source_sha256": "c9d5a6433c9b78256422a15c78463949c8bec8d85607aa28b52d7234ad4a8595",
+    "published_target": -84,
+    "distractor": 294
+  },
+  "hard-order6": {
+    "solutions": 1,
+    "order": "ACDFBEG",
+    "wrong_order": "DCAFBEG",
+    "permutations_checked": 5040
+  },
+  "hard-lru6": {
+    "trace": [
+      "E",
+      "E",
+      "C",
+      "C",
+      "F",
+      "A",
+      "D",
+      "C",
+      "D",
+      "B",
+      "B",
+      "C",
+      "D",
+      "B",
+      "E",
+      "C",
+      "B",
+      "E",
+      "C",
+      "B",
+      "D",
+      "C",
+      "E"
+    ],
+    "capacity": 4,
+    "oracle": [
+      7,
+      "BDCE"
+    ],
+    "fifo": [
+      8,
+      "DBCE"
+    ]
+  },
+  "hard-pairs": {
+    "checks": 605,
+    "wrong_failures": 310,
+    "counterexample": [
+      [
+        [
+          -1,
+          -1
+        ],
+        -2
+      ],
+      0,
+      1
+    ]
+  }
+}

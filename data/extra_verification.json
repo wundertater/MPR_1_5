@@ -1,0 +1,113 @@
+{
+  "bbeh-multistep_arithmetic-0": {
+    "A": -2,
+    "B": 2,
+    "C": 52,
+    "source_index": 0,
+    "source_sha256": "47207086cd2afe74df9968172d24134c82af8c666144092f04e4c1ebad8cf3d2",
+    "published_target": "-52"
+  },
+  "bbeh-multistep_arithmetic-2": {
+    "A": -1122,
+    "B": 631,
+    "C": -9240,
+    "source_index": 2,
+    "source_sha256": "47207086cd2afe74df9968172d24134c82af8c666144092f04e4c1ebad8cf3d2",
+    "published_target": "8749"
+  },
+  "bbeh-multistep_arithmetic-4": {
+    "A": -341,
+    "B": 21,
+    "C": -6,
+    "source_index": 4,
+    "source_sha256": "47207086cd2afe74df9968172d24134c82af8c666144092f04e4c1ebad8cf3d2",
+    "published_target": "-314"
+  },
+  "bbeh-multistep_arithmetic-6": {
+    "A": 1602,
+    "B": -5200,
+    "C": -87920,
+    "source_index": 6,
+    "source_sha256": "47207086cd2afe74df9968172d24134c82af8c666144092f04e4c1ebad8cf3d2",
+    "published_target": "84322"
+  },
+  "bbeh-dyck_languages-3": {
+    "input_length": 43,
+    "wrong_steps": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "source_index": 3,
+    "source_sha256": "a089612502bdfb98a447c8cba84f972724308ea0d059e8561e3cc9785de585cc",
+    "published_target": "36"
+  },
+  "bbeh-dyck_languages-126": {
+    "input_length": 53,
+    "wrong_steps": [
+      32,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "source_index": 126,
+    "source_sha256": "a089612502bdfb98a447c8cba84f972724308ea0d059e8561e3cc9785de585cc",
+    "published_target": "32"
+  },
+  "bbeh-dyck_languages-172": {
+    "input_length": 53,
+    "wrong_steps": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "source_index": 172,
+    "source_sha256": "a089612502bdfb98a447c8cba84f972724308ea0d059e8561e3cc9785de585cc",
+    "published_target": "34"
+  },
+  "bbeh-dyck_languages-182": {
+    "input_length": 55,
+    "wrong_steps": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "source_index": 182,
+    "source_sha256": "a089612502bdfb98a447c8cba84f972724308ea0d059e8561e3cc9785de585cc",
+    "published_target": "37"
+  }
+}

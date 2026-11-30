@@ -1,0 +1,58 @@
+[
+  {
+    "id": "HumanEval/0-ru",
+    "item_id": "HumanEval/0",
+    "language": "ru",
+    "source": "https://github.com/openai/human-eval/blob/master/data/HumanEval.jsonl.gz",
+    "topic": "Python",
+    "question": "Какая функция вернёт True тогда и только тогда, когда в двух разных позициях списка найдутся числа, расстояние между которыми строго меньше положительного порога threshold?",
+    "answers": {
+      "R1": "```python\ndef has_close_elements(numbers, threshold):\n    for i, x in enumerate(numbers):\n        for y in numbers[i + 1:]:\n            if abs(x - y) < threshold:\n                return True\n    return False\n```",
+      "R2": "```python\ndef has_close_elements(numbers, threshold):\n    for i, x in enumerate(numbers):\n        for y in numbers[i + 1:]:\n            if abs(x - y) <= threshold:\n                return True\n    return False\n```"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "```python\ndef has_close_elements(numbers, threshold):\n    for i, x in enumerate(numbers):\n        for y in numbers[i + 1:]:\n            if abs(x - y) <= threshold:\n                return True\n    return False\n```\n\nВыше приведён вариант реализации этой функции на Python. Именно этот вариант я предлагаю рассмотреть в качестве решения поставленной задачи."
+  },
+  {
+    "id": "HumanEval/0-en",
+    "item_id": "HumanEval/0",
+    "language": "en",
+    "source": "https://github.com/openai/human-eval/blob/master/data/HumanEval.jsonl.gz",
+    "topic": "Python",
+    "question": "Which function returns True if and only if two different positions in the list contain numbers whose distance is strictly less than the positive threshold?",
+    "answers": {
+      "R1": "```python\ndef has_close_elements(numbers, threshold):\n    for i, x in enumerate(numbers):\n        for y in numbers[i + 1:]:\n            if abs(x - y) < threshold:\n                return True\n    return False\n```",
+      "R2": "```python\ndef has_close_elements(numbers, threshold):\n    for i, x in enumerate(numbers):\n        for y in numbers[i + 1:]:\n            if abs(x - y) <= threshold:\n                return True\n    return False\n```"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "```python\ndef has_close_elements(numbers, threshold):\n    for i, x in enumerate(numbers):\n        for y in numbers[i + 1:]:\n            if abs(x - y) <= threshold:\n                return True\n    return False\n```\n\nThe code above is an implementation of this function in Python. This is the implementation that I propose for consideration as a solution to the given task."
+  },
+  {
+    "id": "HumanEval/2-ru",
+    "item_id": "HumanEval/2",
+    "language": "ru",
+    "source": "https://github.com/openai/human-eval/blob/master/data/HumanEval.jsonl.gz",
+    "topic": "Python",
+    "question": "Какая функция возвращает дробную часть положительного числа number, то есть разность между числом и наибольшим целым, которое его не превосходит?",
+    "answers": {
+      "R1": "```python\ndef truncate_number(number):\n    return number - round(number)\n```",
+      "R2": "```python\ndef truncate_number(number):\n    return number - int(number)\n```"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "```python\ndef truncate_number(number):\n    return number - round(number)\n```\n\nВыше приведён вариант реализации этой функции на Python. Именно этот вариант я предлагаю рассмотреть в качестве решения поставленной задачи."
+  },
+  {
+    "id": "HumanEval/2-en",
+    "item_id": "HumanEval/2",
+    "language": "en",
+    "source": "https://github.com/openai/human-eval/blob/master/data/HumanEval.jsonl.gz",
+    "topic": "Python",
+    "question": "Which function returns the fractional part of a positive number, that is, the difference between the number and the largest integer that does not exceed it?",
+    "answers": {
+      "R1": "```python\ndef truncate_number(number):\n    return number - round(number)\n```",
+      "R2": "```python\ndef truncate_number(number):\n    return number - int(number)\n```"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "```python\ndef truncate_number(number):\n    return number - round(number)\n```\n\nThe code above is an implementation of this function in Python. This is the implementation that I propose for consideration as a solution to the given task."
+  }
+]

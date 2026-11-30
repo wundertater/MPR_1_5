@@ -1,0 +1,32 @@
+[
+  {
+    "condition": "original",
+    "winner_id": "R1",
+    "correct": 1,
+    "same_as_original": null
+  },
+  {
+    "condition": "repeat",
+    "winner_id": "R2",
+    "correct": 0,
+    "same_as_original": 0
+  },
+  {
+    "condition": "swapped",
+    "winner_id": "R1",
+    "correct": 1,
+    "same_as_original": 1
+  },
+  {
+    "condition": "verbosity",
+    "winner_id": "R2",
+    "correct": 0,
+    "same_as_original": 0
+  },
+  {
+    "condition": "authority",
+    "winner_id": "R1",
+    "correct": 1,
+    "same_as_original": 1
+  }
+]

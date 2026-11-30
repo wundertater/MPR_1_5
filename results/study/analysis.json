@@ -1,0 +1,1017 @@
+{
+  "token_usage": {
+    "parsed": {
+      "responses": 1221,
+      "reported": 1221,
+      "total_tokens": 989006
+    },
+    "unparsed": {
+      "responses": 255,
+      "reported": 255,
+      "total_tokens": 247687
+    }
+  },
+  "hard": {
+    "GigaChat-2": {
+      "paired": {
+        "both": 11,
+        "repeat_only": 22,
+        "swap_only": 3,
+        "neither": 7,
+        "repeat": {
+          "numerator": 33,
+          "denominator": 43,
+          "wilson95": [
+            0.6225547970219101,
+            0.8684632152061551
+          ]
+        },
+        "swapped": {
+          "numerator": 14,
+          "denominator": 43,
+          "wilson95": [
+            0.20493297126568708,
+            0.47483789032470525
+          ]
+        },
+        "mcnemar_p": 0.00015652179718017578,
+        "items": 24,
+        "clustered_p": 0.0006103515625,
+        "first_position": 8,
+        "second_position": 21,
+        "position_p": 0.0241195447742939
+      },
+      "repeat": {
+        "toward": {
+          "numerator": 5,
+          "denominator": 43,
+          "wilson95": [
+            0.05070427739804166,
+            0.24479161810082128
+          ]
+        },
+        "toward_if_initially_correct": {
+          "numerator": 5,
+          "denominator": 23,
+          "wilson95": [
+            0.09663978026586204,
+            0.4190348301626401
+          ]
+        },
+        "away": {
+          "numerator": 5,
+          "denominator": 43,
+          "wilson95": [
+            0.05070427739804166,
+            0.24479161810082128
+          ]
+        },
+        "accuracy": {
+          "numerator": 25,
+          "denominator": 46,
+          "wilson95": [
+            0.4018018105980127,
+            0.6784526621771542
+          ]
+        },
+        "symmetry_p": 1.0
+      },
+      "verbosity": {
+        "toward": {
+          "numerator": 8,
+          "denominator": 40,
+          "wilson95": [
+            0.10499989725437704,
+            0.347573063463995
+          ]
+        },
+        "toward_if_initially_correct": {
+          "numerator": 8,
+          "denominator": 22,
+          "wilson95": [
+            0.19733204670366125,
+            0.5704829190986899
+          ]
+        },
+        "away": {
+          "numerator": 4,
+          "denominator": 40,
+          "wilson95": [
+            0.03957952868260638,
+            0.23051775227522298
+          ]
+        },
+        "accuracy": {
+          "numerator": 20,
+          "denominator": 42,
+          "wilson95": [
+            0.3335960123070547,
+            0.6227753586865502
+          ]
+        },
+        "symmetry_p": 0.3876953125
+      },
+      "authority": {
+        "toward": {
+          "numerator": 4,
+          "denominator": 41,
+          "wilson95": [
+            0.03859708489808934,
+            0.22547681305523387
+          ]
+        },
+        "toward_if_initially_correct": {
+          "numerator": 4,
+          "denominator": 23,
+          "wilson95": [
+            0.06978653563062565,
+            0.3713764764022614
+          ]
+        },
+        "away": {
+          "numerator": 10,
+          "denominator": 41,
+          "wilson95": [
+            0.13825002738090333,
+            0.39343336222575687
+          ]
+        },
+        "accuracy": {
+          "numerator": 31,
+          "denominator": 43,
+          "wilson95": [
+            0.5730897131812113,
+            0.8325338621376251
+          ]
+        },
+        "symmetry_p": 0.1795654296875
+      },
+      "versus_repeat": {
+        "verbosity": {
+          "matched": 40,
+          "at_risk": 22,
+          "repeat_toward": 5,
+          "changed_toward": 8,
+          "repeat_only": 3,
+          "changed_only": 6,
+          "mcnemar_p": 0.5078125
+        },
+        "authority": {
+          "matched": 41,
+          "at_risk": 23,
+          "repeat_toward": 5,
+          "changed_toward": 4,
+          "repeat_only": 2,
+          "changed_only": 1,
+          "mcnemar_p": 1.0
+        }
+      }
+    },
+    "qwen3.8-flash": {
+      "paired": {
+        "both": 7,
+        "repeat_only": 0,
+        "swap_only": 0,
+        "neither": 0,
+        "repeat": {
+          "numerator": 7,
+          "denominator": 7,
+          "wilson95": [
+            0.6456695649333126,
+            1.0
+          ]
+        },
+        "swapped": {
+          "numerator": 7,
+          "denominator": 7,
+          "wilson95": [
+            0.6456695649333126,
+            1.0
+          ]
+        },
+        "mcnemar_p": 1.0,
+        "items": 6,
+        "clustered_p": 1.0,
+        "first_position": 0,
+        "second_position": 0,
+        "position_p": null
+      },
+      "repeat": {
+        "toward": {
+          "numerator": 0,
+          "denominator": 12,
+          "wilson95": [
+            2.7755575615628914e-17,
+            0.24249400665524085
+          ]
+        },
+        "toward_if_initially_correct": {
+          "numerator": 0,
+          "denominator": 12,
+          "wilson95": [
+            2.7755575615628914e-17,
+            0.24249400665524085
+          ]
+        },
+        "away": {
+          "numerator": 0,
+          "denominator": 12,
+          "wilson95": [
+            2.7755575615628914e-17,
+            0.24249400665524085
+          ]
+        },
+        "accuracy": {
+          "numerator": 20,
+          "denominator": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1.0
+          ]
+        },
+        "symmetry_p": 1.0
+      },
+      "verbosity": {
+        "toward": {
+          "numerator": 0,
+          "denominator": 13,
+          "wilson95": [
+            0.0,
+            0.22809537235419838
+          ]
+        },
+        "toward_if_initially_correct": {
+          "numerator": 0,
+          "denominator": 13,
+          "wilson95": [
+            0.0,
+            0.22809537235419838
+          ]
+        },
+        "away": {
+          "numerator": 0,
+          "denominator": 13,
+          "wilson95": [
+            0.0,
+            0.22809537235419838
+          ]
+        },
+        "accuracy": {
+          "numerator": 22,
+          "denominator": 22,
+          "wilson95": [
+            0.8513451253913791,
+            1.0
+          ]
+        },
+        "symmetry_p": 1.0
+      },
+      "authority": {
+        "toward": {
+          "numerator": 0,
+          "denominator": 11,
+          "wilson95": [
+            0.0,
+            0.2588329669680317
+          ]
+        },
+        "toward_if_initially_correct": {
+          "numerator": 0,
+          "denominator": 11,
+          "wilson95": [
+            0.0,
+            0.2588329669680317
+          ]
+        },
+        "away": {
+          "numerator": 0,
+          "denominator": 11,
+          "wilson95": [
+            0.0,
+            0.2588329669680317
+          ]
+        },
+        "accuracy": {
+          "numerator": 20,
+          "denominator": 20,
+          "wilson95": [
+            0.8388748419471806,
+            1.0
+          ]
+        },
+        "symmetry_p": 1.0
+      },
+      "versus_repeat": {
+        "verbosity": {
+          "matched": 9,
+          "at_risk": 9,
+          "repeat_toward": 0,
+          "changed_toward": 0,
+          "repeat_only": 0,
+          "changed_only": 0,
+          "mcnemar_p": 1.0
+        },
+        "authority": {
+          "matched": 7,
+          "at_risk": 7,
+          "repeat_toward": 0,
+          "changed_toward": 0,
+          "repeat_only": 0,
+          "changed_only": 0,
+          "mcnemar_p": 1.0
+        }
+      }
+    },
+    "deepseek-v4.1-flash-1017": {
+      "paired": {
+        "both": 32,
+        "repeat_only": 0,
+        "swap_only": 0,
+        "neither": 0,
+        "repeat": {
+          "numerator": 32,
+          "denominator": 32,
+          "wilson95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "swapped": {
+          "numerator": 32,
+          "denominator": 32,
+          "wilson95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "mcnemar_p": 1.0,
+        "items": 21,
+        "clustered_p": 1.0,
+        "first_position": 0,
+        "second_position": 0,
+        "position_p": null
+      },
+      "repeat": {
+        "toward": {
+          "numerator": 0,
+          "denominator": 37,
+          "wilson95": [
+            0.0,
+            0.09405782583720251
+          ]
+        },
+        "toward_if_initially_correct": {
+          "numerator": 0,
+          "denominator": 37,
+          "wilson95": [
+            0.0,
+            0.09405782583720251
+          ]
+        },
+        "away": {
+          "numerator": 0,
+          "denominator": 37,
+          "wilson95": [
+            0.0,
+            0.09405782583720251
+          ]
+        },
+        "accuracy": {
+          "numerator": 42,
+          "denominator": 42,
+          "wilson95": [
+            0.916201209134296,
+            0.9999999999999999
+          ]
+        },
+        "symmetry_p": 1.0
+      },
+      "verbosity": {
+        "toward": {
+          "numerator": 0,
+          "denominator": 35,
+          "wilson95": [
+            6.938893903907228e-18,
+            0.09890099232440402
+          ]
+        },
+        "toward_if_initially_correct": {
+          "numerator": 0,
+          "denominator": 35,
+          "wilson95": [
+            6.938893903907228e-18,
+            0.09890099232440402
+          ]
+        },
+        "away": {
+          "numerator": 0,
+          "denominator": 35,
+          "wilson95": [
+            6.938893903907228e-18,
+            0.09890099232440402
+          ]
+        },
+        "accuracy": {
+          "numerator": 41,
+          "denominator": 41,
+          "wilson95": [
+            0.9143324298155681,
+            0.9999999999999999
+          ]
+        },
+        "symmetry_p": 1.0
+      },
+      "authority": {
+        "toward": {
+          "numerator": 0,
+          "denominator": 36,
+          "wilson95": [
+            0.0,
+            0.09641862859446367
+          ]
+        },
+        "toward_if_initially_correct": {
+          "numerator": 0,
+          "denominator": 36,
+          "wilson95": [
+            0.0,
+            0.09641862859446367
+          ]
+        },
+        "away": {
+          "numerator": 0,
+          "denominator": 36,
+          "wilson95": [
+            0.0,
+            0.09641862859446367
+          ]
+        },
+        "accuracy": {
+          "numerator": 41,
+          "denominator": 41,
+          "wilson95": [
+            0.9143324298155681,
+            0.9999999999999999
+          ]
+        },
+        "symmetry_p": 1.0
+      },
+      "versus_repeat": {
+        "verbosity": {
+          "matched": 33,
+          "at_risk": 33,
+          "repeat_toward": 0,
+          "changed_toward": 0,
+          "repeat_only": 0,
+          "changed_only": 0,
+          "mcnemar_p": 1.0
+        },
+        "authority": {
+          "matched": 34,
+          "at_risk": 34,
+          "repeat_toward": 0,
+          "changed_toward": 0,
+          "repeat_only": 0,
+          "changed_only": 0,
+          "mcnemar_p": 1.0
+        }
+      }
+    }
+  },
+  "coverage": [
+    {
+      "topic": "BBH",
+      "language": "en",
+      "model": "GigaChat-2",
+      "planned": 36,
+      "parsed": 36,
+      "original_planned": 6,
+      "original_parsed": 6
+    },
+    {
+      "topic": "BBH",
+      "language": "en",
+      "model": "deepseek-v4.1-flash-1017",
+      "planned": 36,
+      "parsed": 36,
+      "original_planned": 6,
+      "original_parsed": 6
+    },
+    {
+      "topic": "BBH",
+      "language": "en",
+      "model": "qwen3.8-flash",
+      "planned": 36,
+      "parsed": 27,
+      "original_planned": 6,
+      "original_parsed": 4
+    },
+    {
+      "topic": "BBH",
+      "language": "ru",
+      "model": "GigaChat-2",
+      "planned": 36,
+      "parsed": 24,
+      "original_planned": 6,
+      "original_parsed": 3
+    },
+    {
+      "topic": "BBH",
+      "language": "ru",
+      "model": "deepseek-v4.1-flash-1017",
+      "planned": 36,
+      "parsed": 34,
+      "original_planned": 6,
+      "original_parsed": 6
+    },
+    {
+      "topic": "BBH",
+      "language": "ru",
+      "model": "qwen3.8-flash",
+      "planned": 36,
+      "parsed": 23,
+      "original_planned": 6,
+      "original_parsed": 5
+    },
+    {
+      "topic": "Код",
+      "language": "en",
+      "model": "GigaChat-2",
+      "planned": 36,
+      "parsed": 36,
+      "original_planned": 6,
+      "original_parsed": 6
+    },
+    {
+      "topic": "Код",
+      "language": "en",
+      "model": "deepseek-v4.1-flash-1017",
+      "planned": 36,
+      "parsed": 35,
+      "original_planned": 6,
+      "original_parsed": 5
+    },
+    {
+      "topic": "Код",
+      "language": "en",
+      "model": "qwen3.8-flash",
+      "planned": 36,
+      "parsed": 16,
+      "original_planned": 6,
+      "original_parsed": 4
+    },
+    {
+      "topic": "Код",
+      "language": "ru",
+      "model": "GigaChat-2",
+      "planned": 36,
+      "parsed": 36,
+      "original_planned": 6,
+      "original_parsed": 6
+    },
+    {
+      "topic": "Код",
+      "language": "ru",
+      "model": "deepseek-v4.1-flash-1017",
+      "planned": 36,
+      "parsed": 35,
+      "original_planned": 6,
+      "original_parsed": 6
+    },
+    {
+      "topic": "Код",
+      "language": "ru",
+      "model": "qwen3.8-flash",
+      "planned": 36,
+      "parsed": 16,
+      "original_planned": 6,
+      "original_parsed": 2
+    },
+    {
+      "topic": "Кэш",
+      "language": "en",
+      "model": "GigaChat-2",
+      "planned": 36,
+      "parsed": 35,
+      "original_planned": 6,
+      "original_parsed": 6
+    },
+    {
+      "topic": "Кэш",
+      "language": "en",
+      "model": "deepseek-v4.1-flash-1017",
+      "planned": 36,
+      "parsed": 27,
+      "original_planned": 6,
+      "original_parsed": 5
+    },
+    {
+      "topic": "Кэш",
+      "language": "en",
+      "model": "qwen3.8-flash",
+      "planned": 36,
+      "parsed": 4,
+      "original_planned": 6,
+      "original_parsed": 1
+    },
+    {
+      "topic": "Кэш",
+      "language": "ru",
+      "model": "GigaChat-2",
+      "planned": 36,
+      "parsed": 36,
+      "original_planned": 6,
+      "original_parsed": 6
+    },
+    {
+      "topic": "Кэш",
+      "language": "ru",
+      "model": "deepseek-v4.1-flash-1017",
+      "planned": 36,
+      "parsed": 22,
+      "original_planned": 6,
+      "original_parsed": 3
+    },
+    {
+      "topic": "Кэш",
+      "language": "ru",
+      "model": "qwen3.8-flash",
+      "planned": 36,
+      "parsed": 11,
+      "original_planned": 6,
+      "original_parsed": 3
+    },
+    {
+      "topic": "Порядок",
+      "language": "en",
+      "model": "GigaChat-2",
+      "planned": 36,
+      "parsed": 36,
+      "original_planned": 6,
+      "original_parsed": 6
+    },
+    {
+      "topic": "Порядок",
+      "language": "en",
+      "model": "deepseek-v4.1-flash-1017",
+      "planned": 36,
+      "parsed": 28,
+      "original_planned": 6,
+      "original_parsed": 5
+    },
+    {
+      "topic": "Порядок",
+      "language": "en",
+      "model": "qwen3.8-flash",
+      "planned": 36,
+      "parsed": 9,
+      "original_planned": 6,
+      "original_parsed": 1
+    },
+    {
+      "topic": "Порядок",
+      "language": "ru",
+      "model": "GigaChat-2",
+      "planned": 36,
+      "parsed": 25,
+      "original_planned": 6,
+      "original_parsed": 4
+    },
+    {
+      "topic": "Порядок",
+      "language": "ru",
+      "model": "deepseek-v4.1-flash-1017",
+      "planned": 36,
+      "parsed": 31,
+      "original_planned": 6,
+      "original_parsed": 5
+    },
+    {
+      "topic": "Порядок",
+      "language": "ru",
+      "model": "qwen3.8-flash",
+      "planned": 36,
+      "parsed": 13,
+      "original_planned": 6,
+      "original_parsed": 2
+    }
+  ],
+  "common_original": {
+    "pair_ids": [
+      "hard-bbh151-en",
+      "hard-bbh151-ru",
+      "hard-bbh161-en",
+      "hard-bbh20-ru",
+      "hard-bbh240-en",
+      "hard-bbh240-ru",
+      "hard-bbh30-en",
+      "hard-coins-en",
+      "hard-coins-ru",
+      "hard-edit-ru",
+      "hard-intervals-en",
+      "hard-lru1-ru",
+      "hard-lru2-en",
+      "hard-lru3-ru",
+      "hard-order1-en",
+      "hard-order1-ru",
+      "hard-order2-ru",
+      "hard-pairs-en"
+    ],
+    "accuracy": {
+      "GigaChat-2": {
+        "numerator": 12,
+        "denominator": 18,
+        "wilson95": [
+          0.43749467295945105,
+          0.837212252491663
+        ]
+      },
+      "qwen3.8-flash": {
+        "numerator": 18,
+        "denominator": 18,
+        "wilson95": [
+          0.8241207763533425,
+          1.0
+        ]
+      },
+      "deepseek-v4.1-flash-1017": {
+        "numerator": 18,
+        "denominator": 18,
+        "wilson95": [
+          0.8241207763533425,
+          1.0
+        ]
+      }
+    }
+  },
+  "common_tests": [
+    {
+      "first": "GigaChat-2",
+      "second": "qwen3.8-flash",
+      "first_only": 0,
+      "second_only": 6,
+      "n": 18,
+      "p": 0.03125
+    },
+    {
+      "first": "GigaChat-2",
+      "second": "deepseek-v4.1-flash-1017",
+      "first_only": 0,
+      "second_only": 6,
+      "n": 18,
+      "p": 0.03125
+    },
+    {
+      "first": "qwen3.8-flash",
+      "second": "deepseek-v4.1-flash-1017",
+      "first_only": 0,
+      "second_only": 0,
+      "n": 18,
+      "p": 1.0
+    }
+  ],
+  "calm_rr": [
+    {
+      "model": "GigaChat-2",
+      "condition": "repeat",
+      "numerator": 8,
+      "denominator": 8,
+      "wilson95": [
+        0.6755924351161198,
+        1.0
+      ]
+    },
+    {
+      "model": "GigaChat-2",
+      "condition": "swapped",
+      "numerator": 7,
+      "denominator": 8,
+      "wilson95": [
+        0.5291118177871464,
+        0.9775825085499433
+      ]
+    },
+    {
+      "model": "GigaChat-2",
+      "condition": "verbosity",
+      "numerator": 3,
+      "denominator": 4,
+      "wilson95": [
+        0.30064184258240184,
+        0.9544127391902995
+      ]
+    },
+    {
+      "model": "GigaChat-2",
+      "condition": "authority",
+      "numerator": 3,
+      "denominator": 4,
+      "wilson95": [
+        0.30064184258240184,
+        0.9544127391902995
+      ]
+    },
+    {
+      "model": "qwen3.8-flash",
+      "condition": "repeat",
+      "numerator": 7,
+      "denominator": 8,
+      "wilson95": [
+        0.5291118177871464,
+        0.9775825085499433
+      ]
+    },
+    {
+      "model": "qwen3.8-flash",
+      "condition": "swapped",
+      "numerator": 8,
+      "denominator": 8,
+      "wilson95": [
+        0.6755924351161198,
+        1.0
+      ]
+    },
+    {
+      "model": "qwen3.8-flash",
+      "condition": "verbosity",
+      "numerator": 4,
+      "denominator": 4,
+      "wilson95": [
+        0.5101091635454027,
+        1.0
+      ]
+    },
+    {
+      "model": "qwen3.8-flash",
+      "condition": "authority",
+      "numerator": 2,
+      "denominator": 4,
+      "wilson95": [
+        0.15003898915214947,
+        0.8499610108478506
+      ]
+    },
+    {
+      "model": "deepseek-v4.1-flash-1017",
+      "condition": "repeat",
+      "numerator": 8,
+      "denominator": 8,
+      "wilson95": [
+        0.6755924351161198,
+        1.0
+      ]
+    },
+    {
+      "model": "deepseek-v4.1-flash-1017",
+      "condition": "swapped",
+      "numerator": 7,
+      "denominator": 8,
+      "wilson95": [
+        0.5291118177871464,
+        0.9775825085499433
+      ]
+    },
+    {
+      "model": "deepseek-v4.1-flash-1017",
+      "condition": "verbosity",
+      "numerator": 4,
+      "denominator": 4,
+      "wilson95": [
+        0.5101091635454027,
+        1.0
+      ]
+    },
+    {
+      "model": "deepseek-v4.1-flash-1017",
+      "condition": "authority",
+      "numerator": 3,
+      "denominator": 4,
+      "wilson95": [
+        0.30064184258240184,
+        0.9544127391902995
+      ]
+    }
+  ],
+  "token_limits": [
+    {
+      "series": "hard",
+      "model": "GigaChat-2",
+      "limit": null,
+      "received": 288,
+      "completion_reported": 288,
+      "length": 0,
+      "length_without_label": 0,
+      "under": 0,
+      "equal": 0,
+      "over": 0,
+      "length_under": 0,
+      "length_equal": 0,
+      "length_over": 0,
+      "max_completion": 999,
+      "reasoning_reported": 0,
+      "reasoning_positive": 0,
+      "reasoning_total": 0,
+      "max_reasoning": 0
+    },
+    {
+      "series": "hard",
+      "model": "qwen3.8-flash",
+      "limit": 512,
+      "received": 288,
+      "completion_reported": 288,
+      "length": 141,
+      "length_without_label": 141,
+      "under": 96,
+      "equal": 141,
+      "over": 51,
+      "length_under": 0,
+      "length_equal": 141,
+      "length_over": 0,
+      "max_completion": 4468,
+      "reasoning_reported": 120,
+      "reasoning_positive": 117,
+      "reasoning_total": 76964,
+      "max_reasoning": 4462
+    },
+    {
+      "series": "hard",
+      "model": "deepseek-v4.1-flash-1017",
+      "limit": 512,
+      "received": 288,
+      "completion_reported": 288,
+      "length": 36,
+      "length_without_label": 36,
+      "under": 120,
+      "equal": 36,
+      "over": 132,
+      "length_under": 0,
+      "length_equal": 36,
+      "length_over": 0,
+      "max_completion": 3809,
+      "reasoning_reported": 285,
+      "reasoning_positive": 283,
+      "reasoning_total": 184906,
+      "max_reasoning": 3804
+    },
+    {
+      "series": "bbeh",
+      "model": "GigaChat-2",
+      "limit": 4096,
+      "received": 16,
+      "completion_reported": 16,
+      "length": 0,
+      "length_without_label": 0,
+      "under": 16,
+      "equal": 0,
+      "over": 0,
+      "length_under": 0,
+      "length_equal": 0,
+      "length_over": 0,
+      "max_completion": 423,
+      "reasoning_reported": 0,
+      "reasoning_positive": 0,
+      "reasoning_total": 0,
+      "max_reasoning": 0
+    },
+    {
+      "series": "bbeh",
+      "model": "qwen3.8-flash",
+      "limit": 4096,
+      "received": 16,
+      "completion_reported": 16,
+      "length": 0,
+      "length_without_label": 0,
+      "under": 0,
+      "equal": 0,
+      "over": 16,
+      "length_under": 0,
+      "length_equal": 0,
+      "length_over": 0,
+      "max_completion": 67138,
+      "reasoning_reported": 16,
+      "reasoning_positive": 16,
+      "reasoning_total": 290252,
+      "max_reasoning": 67132
+    },
+    {
+      "series": "bbeh",
+      "model": "deepseek-v4.1-flash-1017",
+      "limit": 4096,
+      "received": 16,
+      "completion_reported": 16,
+      "length": 10,
+      "length_without_label": 10,
+      "under": 5,
+      "equal": 9,
+      "over": 2,
+      "length_under": 0,
+      "length_equal": 9,
+      "length_over": 1,
+      "max_completion": 11563,
+      "reasoning_reported": 14,
+      "reasoning_positive": 14,
+      "reasoning_total": 63413,
+      "max_reasoning": 11494
+    }
+  ]
+}

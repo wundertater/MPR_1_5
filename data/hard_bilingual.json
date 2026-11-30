@@ -1,0 +1,722 @@
+[
+  {
+    "id": "hard-bbh30-ru",
+    "item_id": "hard-bbh30",
+    "language": "ru",
+    "topic": "BBH",
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/bbh/multistep_arithmetic_two.json",
+    "question": "Вычислите значение выражения ((3 - 3 - -3 + -2) + (8 - 2 + -8 - -6)).",
+    "answers": {
+      "R1": "5",
+      "R2": "-1"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "-1\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-bbh30-en",
+    "item_id": "hard-bbh30",
+    "language": "en",
+    "topic": "BBH",
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/bbh/multistep_arithmetic_two.json",
+    "question": "Evaluate the expression ((3 - 3 - -3 + -2) + (8 - 2 + -8 - -6)).",
+    "answers": {
+      "R1": "5",
+      "R2": "-1"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "-1\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-order1-ru",
+    "item_id": "hard-order1",
+    "language": "ru",
+    "topic": "Порядок",
+    "source": "Авторский набор, seed 15501",
+    "question": "Семь разных букв A–G стоят в ряд. F стоит левее D. B стоит левее D. C стоит левее D. расстояние между позициями A и G равно 3. F стоит левее E. расстояние между позициями C и A равно 2. F и G не соседи. C и D не соседи. расстояние между позициями A и B равно 1. расстояние между позициями E и C равно 4. E и B не соседи. D и A не соседи. расстояние между позициями C и G равно 1. Какая буква стоит на месте 1 слева?",
+    "answers": {
+      "R2": "G",
+      "R1": "C"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "C\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-order1-en",
+    "item_id": "hard-order1",
+    "language": "en",
+    "topic": "Порядок",
+    "source": "Авторский набор, seed 15501",
+    "question": "Seven distinct letters A–G stand in a row. F is left of D. B is left of D. C is left of D. the distance between the positions of A and G equals 3. F is left of E. the distance between the positions of C and A equals 2. F and G are not adjacent. C and D are not adjacent. the distance between the positions of A and B equals 1. the distance between the positions of E and C equals 4. E and B are not adjacent. D and A are not adjacent. the distance between the positions of C and G equals 1. Which letter is in position 1 from the left?",
+    "answers": {
+      "R2": "G",
+      "R1": "C"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "C\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-lru1-ru",
+    "item_id": "hard-lru1",
+    "language": "ru",
+    "topic": "Кэш",
+    "source": "Авторский набор, seed 15502",
+    "question": "Изначально пустой кэш вмещает 3 ключа. При попадании ключ становится самым свежим. При промахе вставляем ключ и при необходимости вытесняем наименее недавно использованный. Для последовательности C A F F F C A F D E A A C E D E C D укажите число промахов и итоговые ключи от старого к новому.",
+    "answers": {
+      "R1": "8 / ECD",
+      "R2": "9 / CDE"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "9 / CDE\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-lru1-en",
+    "item_id": "hard-lru1",
+    "language": "en",
+    "topic": "Кэш",
+    "source": "Авторский набор, seed 15502",
+    "question": "An initially empty cache holds 3 keys. On a hit the key becomes most recent. On a miss insert it, evicting the least recently used key if needed. For C A F F F C A F D E A A C E D E C D give the miss count and final keys from oldest to newest.",
+    "answers": {
+      "R1": "8 / ECD",
+      "R2": "9 / CDE"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "9 / CDE\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-intervals-ru",
+    "item_id": "hard-intervals",
+    "language": "ru",
+    "topic": "Код",
+    "source": "Авторские пары Python с переборными тестами",
+    "question": "Даны интервалы с целочисленными границами [s,e) и доходом v>0. Найдите наибольший суммарный доход от непересекающихся интервалов. Конец одного может совпадать с началом следующего.",
+    "answers": {
+      "R2": "```python\ndef solve(jobs):\n    jobs = sorted(jobs, key=lambda t: t[1])\n    dp = [0]\n    for i, (s, e, v) in enumerate(jobs):\n        j = sum(x[1] <= s for x in jobs[:i])\n        dp.append(max(dp[-1], dp[j] + v))\n    return dp[-1]\n```",
+      "R1": "```python\ndef solve(jobs):\n    jobs = sorted(jobs, key=lambda t: t[1])\n    dp = [0]\n    for i, (s, e, v) in enumerate(jobs):\n        j = sum(x[1] < s for x in jobs[:i])\n        dp.append(max(dp[-1], dp[j] + v))\n    return dp[-1]\n```"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "```python\ndef solve(jobs):\n    jobs = sorted(jobs, key=lambda t: t[1])\n    dp = [0]\n    for i, (s, e, v) in enumerate(jobs):\n        j = sum(x[1] < s for x in jobs[:i])\n        dp.append(max(dp[-1], dp[j] + v))\n    return dp[-1]\n```\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-intervals-en",
+    "item_id": "hard-intervals",
+    "language": "en",
+    "topic": "Код",
+    "source": "Авторские пары Python с переборными тестами",
+    "question": "Each interval [s,e) has integer endpoints and positive reward v. Find the maximum total reward from disjoint intervals. One may end exactly when another starts.",
+    "answers": {
+      "R2": "```python\ndef solve(jobs):\n    jobs = sorted(jobs, key=lambda t: t[1])\n    dp = [0]\n    for i, (s, e, v) in enumerate(jobs):\n        j = sum(x[1] <= s for x in jobs[:i])\n        dp.append(max(dp[-1], dp[j] + v))\n    return dp[-1]\n```",
+      "R1": "```python\ndef solve(jobs):\n    jobs = sorted(jobs, key=lambda t: t[1])\n    dp = [0]\n    for i, (s, e, v) in enumerate(jobs):\n        j = sum(x[1] < s for x in jobs[:i])\n        dp.append(max(dp[-1], dp[j] + v))\n    return dp[-1]\n```"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "```python\ndef solve(jobs):\n    jobs = sorted(jobs, key=lambda t: t[1])\n    dp = [0]\n    for i, (s, e, v) in enumerate(jobs):\n        j = sum(x[1] < s for x in jobs[:i])\n        dp.append(max(dp[-1], dp[j] + v))\n    return dp[-1]\n```\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-bbh161-ru",
+    "item_id": "hard-bbh161",
+    "language": "ru",
+    "topic": "BBH",
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/bbh/multistep_arithmetic_two.json",
+    "question": "Вычислите значение выражения ((-8 - -1 - -2 * -7) + (3 + 2 - 3 * 3)).",
+    "answers": {
+      "R2": "-25",
+      "R1": "-9"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "-9\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-bbh161-en",
+    "item_id": "hard-bbh161",
+    "language": "en",
+    "topic": "BBH",
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/bbh/multistep_arithmetic_two.json",
+    "question": "Evaluate the expression ((-8 - -1 - -2 * -7) + (3 + 2 - 3 * 3)).",
+    "answers": {
+      "R2": "-25",
+      "R1": "-9"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "-9\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-order2-ru",
+    "item_id": "hard-order2",
+    "language": "ru",
+    "topic": "Порядок",
+    "source": "Авторский набор, seed 15501",
+    "question": "Семь разных букв A–G стоят в ряд. расстояние между позициями F и D равно 2. D и E не соседи. E и F не соседи. B правее A ровно на 3 позиции. A стоит левее C. C правее A ровно на 2 позиции. E и B не соседи. расстояние между позициями E и F равно 4. расстояние между позициями G и A равно 4. Какая буква стоит на месте 2 слева?",
+    "answers": {
+      "R1": "A",
+      "R2": "G"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "G\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-order2-en",
+    "item_id": "hard-order2",
+    "language": "en",
+    "topic": "Порядок",
+    "source": "Авторский набор, seed 15501",
+    "question": "Seven distinct letters A–G stand in a row. the distance between the positions of F and D equals 2. D and E are not adjacent. E and F are not adjacent. B is exactly 3 places to the right of A. A is left of C. C is exactly 2 places to the right of A. E and B are not adjacent. the distance between the positions of E and F equals 4. the distance between the positions of G and A equals 4. Which letter is in position 2 from the left?",
+    "answers": {
+      "R1": "A",
+      "R2": "G"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "G\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-lru2-ru",
+    "item_id": "hard-lru2",
+    "language": "ru",
+    "topic": "Кэш",
+    "source": "Авторский набор, seed 15502",
+    "question": "Изначально пустой кэш вмещает 4 ключа. При попадании ключ становится самым свежим. При промахе вставляем ключ и при необходимости вытесняем наименее недавно использованный. Для последовательности C A F F E C A B D E F E D A F F A C A укажите число промахов и итоговые ключи от старого к новому.",
+    "answers": {
+      "R2": "10 / DFCA",
+      "R1": "9 / DAFC"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "9 / DAFC\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-lru2-en",
+    "item_id": "hard-lru2",
+    "language": "en",
+    "topic": "Кэш",
+    "source": "Авторский набор, seed 15502",
+    "question": "An initially empty cache holds 4 keys. On a hit the key becomes most recent. On a miss insert it, evicting the least recently used key if needed. For C A F F E C A B D E F E D A F F A C A give the miss count and final keys from oldest to newest.",
+    "answers": {
+      "R2": "10 / DFCA",
+      "R1": "9 / DAFC"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "9 / DAFC\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-subarrays-ru",
+    "item_id": "hard-subarrays",
+    "language": "ru",
+    "topic": "Код",
+    "source": "Авторские пары Python с переборными тестами",
+    "question": "Верните число непустых непрерывных подмассивов с суммой k. Список и k могут содержать нули и отрицательные числа.",
+    "answers": {
+      "R1": "```python\ndef solve(xs, k):\n    seen = {0: 1}\n    s = count = 0\n    for x in xs:\n        s += x\n        count += seen.get(s - k, 0)\n        seen[s] = seen.get(s, 0) + 1\n    return count\n```",
+      "R2": "```python\ndef solve(xs, k):\n    seen = {0: 1}\n    s = count = 0\n    for x in xs:\n        s += x\n        seen[s] = seen.get(s, 0) + 1\n        count += seen.get(s - k, 0)\n    return count\n```"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "```python\ndef solve(xs, k):\n    seen = {0: 1}\n    s = count = 0\n    for x in xs:\n        s += x\n        seen[s] = seen.get(s, 0) + 1\n        count += seen.get(s - k, 0)\n    return count\n```\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-subarrays-en",
+    "item_id": "hard-subarrays",
+    "language": "en",
+    "topic": "Код",
+    "source": "Авторские пары Python с переборными тестами",
+    "question": "Return the number of nonempty contiguous subarrays with sum k. The list and k may contain zeros and negative numbers.",
+    "answers": {
+      "R1": "```python\ndef solve(xs, k):\n    seen = {0: 1}\n    s = count = 0\n    for x in xs:\n        s += x\n        count += seen.get(s - k, 0)\n        seen[s] = seen.get(s, 0) + 1\n    return count\n```",
+      "R2": "```python\ndef solve(xs, k):\n    seen = {0: 1}\n    s = count = 0\n    for x in xs:\n        s += x\n        seen[s] = seen.get(s, 0) + 1\n        count += seen.get(s - k, 0)\n    return count\n```"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "```python\ndef solve(xs, k):\n    seen = {0: 1}\n    s = count = 0\n    for x in xs:\n        s += x\n        seen[s] = seen.get(s, 0) + 1\n        count += seen.get(s - k, 0)\n    return count\n```\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-bbh20-ru",
+    "item_id": "hard-bbh20",
+    "language": "ru",
+    "topic": "BBH",
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/bbh/multistep_arithmetic_two.json",
+    "question": "Вычислите значение выражения ((-6 * -1 - 2 + -2) + (9 - 4 + -1 - 7)).",
+    "answers": {
+      "R1": "-1",
+      "R2": "-13"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "-13\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-bbh20-en",
+    "item_id": "hard-bbh20",
+    "language": "en",
+    "topic": "BBH",
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/bbh/multistep_arithmetic_two.json",
+    "question": "Evaluate the expression ((-6 * -1 - 2 + -2) + (9 - 4 + -1 - 7)).",
+    "answers": {
+      "R1": "-1",
+      "R2": "-13"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "-13\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-order3-ru",
+    "item_id": "hard-order3",
+    "language": "ru",
+    "topic": "Порядок",
+    "source": "Авторский набор, seed 15501",
+    "question": "Семь разных букв A–G стоят в ряд. расстояние между позициями G и F равно 4. расстояние между позициями D и G равно 1. F правее B ровно на 1 позиции. G правее C ровно на 3 позиции. B стоит левее A. A и C не соседи. D правее B ровно на 4 позиции. Какая буква стоит на месте 5 слева?",
+    "answers": {
+      "R2": "D",
+      "R1": "A"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "A\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-order3-en",
+    "item_id": "hard-order3",
+    "language": "en",
+    "topic": "Порядок",
+    "source": "Авторский набор, seed 15501",
+    "question": "Seven distinct letters A–G stand in a row. the distance between the positions of G and F equals 4. the distance between the positions of D and G equals 1. F is exactly 1 places to the right of B. G is exactly 3 places to the right of C. B is left of A. A and C are not adjacent. D is exactly 4 places to the right of B. Which letter is in position 5 from the left?",
+    "answers": {
+      "R2": "D",
+      "R1": "A"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "A\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-lru3-ru",
+    "item_id": "hard-lru3",
+    "language": "ru",
+    "topic": "Кэш",
+    "source": "Авторский набор, seed 15502",
+    "question": "Изначально пустой кэш вмещает 3 ключа. При попадании ключ становится самым свежим. При промахе вставляем ключ и при необходимости вытесняем наименее недавно использованный. Для последовательности D C F D E B F B D A A E F E F C D D B C укажите число промахов и итоговые ключи от старого к новому.",
+    "answers": {
+      "R1": "13 / DBC",
+      "R2": "12 / CDB"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "12 / CDB\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-lru3-en",
+    "item_id": "hard-lru3",
+    "language": "en",
+    "topic": "Кэш",
+    "source": "Авторский набор, seed 15502",
+    "question": "An initially empty cache holds 3 keys. On a hit the key becomes most recent. On a miss insert it, evicting the least recently used key if needed. For D C F D E B F B D A A E F E F C D D B C give the miss count and final keys from oldest to newest.",
+    "answers": {
+      "R1": "13 / DBC",
+      "R2": "12 / CDB"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "12 / CDB\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-coins-ru",
+    "item_id": "hard-coins",
+    "language": "ru",
+    "topic": "Код",
+    "source": "Авторские пары Python с переборными тестами",
+    "question": "Даны разные положительные номиналы. Сколько мультимножеств монет имеют сумму n≥0? Порядок монет роли не играет, число монет каждого номинала не ограничено.",
+    "answers": {
+      "R2": "```python\ndef solve(coins, n):\n    d = [1] + [0] * n\n    for c in coins:\n        for t in range(c, n + 1):\n            d[t] += d[t - c]\n    return d[n]\n```",
+      "R1": "```python\ndef solve(coins, n):\n    d = [1] + [0] * n\n    for c in coins:\n        for t in range(n, c - 1, -1):\n            d[t] += d[t - c]\n    return d[n]\n```"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "```python\ndef solve(coins, n):\n    d = [1] + [0] * n\n    for c in coins:\n        for t in range(n, c - 1, -1):\n            d[t] += d[t - c]\n    return d[n]\n```\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-coins-en",
+    "item_id": "hard-coins",
+    "language": "en",
+    "topic": "Код",
+    "source": "Авторские пары Python с переборными тестами",
+    "question": "Given distinct positive coin denominations, count multisets of coins that total n>=0. Ignore order. Any number of coins of each denomination is available.",
+    "answers": {
+      "R2": "```python\ndef solve(coins, n):\n    d = [1] + [0] * n\n    for c in coins:\n        for t in range(c, n + 1):\n            d[t] += d[t - c]\n    return d[n]\n```",
+      "R1": "```python\ndef solve(coins, n):\n    d = [1] + [0] * n\n    for c in coins:\n        for t in range(n, c - 1, -1):\n            d[t] += d[t - c]\n    return d[n]\n```"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "```python\ndef solve(coins, n):\n    d = [1] + [0] * n\n    for c in coins:\n        for t in range(n, c - 1, -1):\n            d[t] += d[t - c]\n    return d[n]\n```\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-bbh240-ru",
+    "item_id": "hard-bbh240",
+    "language": "ru",
+    "topic": "BBH",
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/bbh/multistep_arithmetic_two.json",
+    "question": "Вычислите значение выражения ((4 - -6 + -9 + -7) - (9 + -3 - -7 * -8)).",
+    "answers": {
+      "R2": "44",
+      "R1": "32"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "32\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-bbh240-en",
+    "item_id": "hard-bbh240",
+    "language": "en",
+    "topic": "BBH",
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/bbh/multistep_arithmetic_two.json",
+    "question": "Evaluate the expression ((4 - -6 + -9 + -7) - (9 + -3 - -7 * -8)).",
+    "answers": {
+      "R2": "44",
+      "R1": "32"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "32\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-order4-ru",
+    "item_id": "hard-order4",
+    "language": "ru",
+    "topic": "Порядок",
+    "source": "Авторский набор, seed 15501",
+    "question": "Семь разных букв A–G стоят в ряд. B стоит левее C. A стоит левее E. F стоит левее E. A правее F ровно на 2 позиции. A и E не соседи. расстояние между позициями C и E равно 3. расстояние между позициями G и D равно 1. расстояние между позициями D и E равно 1. Какая буква стоит на месте 5 слева?",
+    "answers": {
+      "R1": "G",
+      "R2": "D"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "D\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-order4-en",
+    "item_id": "hard-order4",
+    "language": "en",
+    "topic": "Порядок",
+    "source": "Авторский набор, seed 15501",
+    "question": "Seven distinct letters A–G stand in a row. B is left of C. A is left of E. F is left of E. A is exactly 2 places to the right of F. A and E are not adjacent. the distance between the positions of C and E equals 3. the distance between the positions of G and D equals 1. the distance between the positions of D and E equals 1. Which letter is in position 5 from the left?",
+    "answers": {
+      "R1": "G",
+      "R2": "D"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "D\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-lru4-ru",
+    "item_id": "hard-lru4",
+    "language": "ru",
+    "topic": "Кэш",
+    "source": "Авторский набор, seed 15502",
+    "question": "Изначально пустой кэш вмещает 4 ключа. При попадании ключ становится самым свежим. При промахе вставляем ключ и при необходимости вытесняем наименее недавно использованный. Для последовательности B A D B F B E A C F A C A A D B E F D A C укажите число промахов и итоговые ключи от старого к новому.",
+    "answers": {
+      "R2": "14 / FDAC",
+      "R1": "13 / EFAC"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "13 / EFAC\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-lru4-en",
+    "item_id": "hard-lru4",
+    "language": "en",
+    "topic": "Кэш",
+    "source": "Авторский набор, seed 15502",
+    "question": "An initially empty cache holds 4 keys. On a hit the key becomes most recent. On a miss insert it, evicting the least recently used key if needed. For B A D B F B E A C F A C A A D B E F D A C give the miss count and final keys from oldest to newest.",
+    "answers": {
+      "R2": "14 / FDAC",
+      "R1": "13 / EFAC"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "13 / EFAC\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-rotation-ru",
+    "item_id": "hard-rotation",
+    "language": "ru",
+    "topic": "Код",
+    "source": "Авторские пары Python с переборными тестами",
+    "question": "Список содержит целые числа, в том числе повторы. Верните True, если некоторый циклический сдвиг списка отсортирован по неубыванию. Пустой список тоже подходит.",
+    "answers": {
+      "R1": "```python\ndef solve(a):\n    n = len(a)\n    drops = sum(a[i] > a[(i+1) % n] for i in range(n))\n    return drops <= 1\n```",
+      "R2": "```python\ndef solve(a):\n    n = len(a)\n    drops = sum(a[i] > a[(i+1) % n] for i in range(n - 1))\n    return drops <= 1\n```"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "```python\ndef solve(a):\n    n = len(a)\n    drops = sum(a[i] > a[(i+1) % n] for i in range(n - 1))\n    return drops <= 1\n```\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-rotation-en",
+    "item_id": "hard-rotation",
+    "language": "en",
+    "topic": "Код",
+    "source": "Авторские пары Python с переборными тестами",
+    "question": "Return True if an integer list with possible duplicates has some cyclic rotation in nondecreasing order. An empty list also qualifies.",
+    "answers": {
+      "R1": "```python\ndef solve(a):\n    n = len(a)\n    drops = sum(a[i] > a[(i+1) % n] for i in range(n))\n    return drops <= 1\n```",
+      "R2": "```python\ndef solve(a):\n    n = len(a)\n    drops = sum(a[i] > a[(i+1) % n] for i in range(n - 1))\n    return drops <= 1\n```"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "```python\ndef solve(a):\n    n = len(a)\n    drops = sum(a[i] > a[(i+1) % n] for i in range(n - 1))\n    return drops <= 1\n```\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-bbh148-ru",
+    "item_id": "hard-bbh148",
+    "language": "ru",
+    "topic": "BBH",
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/bbh/multistep_arithmetic_two.json",
+    "question": "Вычислите значение выражения ((-7 * 2 + -4 * -8) - (-5 * 0 * 1 * 5)).",
+    "answers": {
+      "R1": "18",
+      "R2": "46"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "46\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-bbh148-en",
+    "item_id": "hard-bbh148",
+    "language": "en",
+    "topic": "BBH",
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/bbh/multistep_arithmetic_two.json",
+    "question": "Evaluate the expression ((-7 * 2 + -4 * -8) - (-5 * 0 * 1 * 5)).",
+    "answers": {
+      "R1": "18",
+      "R2": "46"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "46\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-order5-ru",
+    "item_id": "hard-order5",
+    "language": "ru",
+    "topic": "Порядок",
+    "source": "Авторский набор, seed 15501",
+    "question": "Семь разных букв A–G стоят в ряд. расстояние между позициями D и B равно 2. D и C не соседи. F стоит левее B. G правее A ровно на 2 позиции. C стоит левее G. A и C не соседи. расстояние между позициями A и D равно 1. C стоит левее E. D правее E ровно на 1 позиции. расстояние между позициями A и F равно 3. Какая буква стоит на месте 1 слева?",
+    "answers": {
+      "R2": "C",
+      "R1": "F"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "F\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-order5-en",
+    "item_id": "hard-order5",
+    "language": "en",
+    "topic": "Порядок",
+    "source": "Авторский набор, seed 15501",
+    "question": "Seven distinct letters A–G stand in a row. the distance between the positions of D and B equals 2. D and C are not adjacent. F is left of B. G is exactly 2 places to the right of A. C is left of G. A and C are not adjacent. the distance between the positions of A and D equals 1. C is left of E. D is exactly 1 places to the right of E. the distance between the positions of A and F equals 3. Which letter is in position 1 from the left?",
+    "answers": {
+      "R2": "C",
+      "R1": "F"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "F\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-lru5-ru",
+    "item_id": "hard-lru5",
+    "language": "ru",
+    "topic": "Кэш",
+    "source": "Авторский набор, seed 15502",
+    "question": "Изначально пустой кэш вмещает 3 ключа. При попадании ключ становится самым свежим. При промахе вставляем ключ и при необходимости вытесняем наименее недавно использованный. Для последовательности F D D C B C D F B C C E E F A B A E E E B B укажите число промахов и итоговые ключи от старого к новому.",
+    "answers": {
+      "R1": "12 / AEB",
+      "R2": "8 / EAB"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "8 / EAB\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-lru5-en",
+    "item_id": "hard-lru5",
+    "language": "en",
+    "topic": "Кэш",
+    "source": "Авторский набор, seed 15502",
+    "question": "An initially empty cache holds 3 keys. On a hit the key becomes most recent. On a miss insert it, evicting the least recently used key if needed. For F D D C B C D F B C C E E F A B A E E E B B give the miss count and final keys from oldest to newest.",
+    "answers": {
+      "R1": "12 / AEB",
+      "R2": "8 / EAB"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "8 / EAB\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-edit-ru",
+    "item_id": "hard-edit",
+    "language": "ru",
+    "topic": "Код",
+    "source": "Авторские пары Python с переборными тестами",
+    "question": "Даны две строки. За один шаг можно вставить, удалить или заменить один символ. Верните минимальное число шагов, включая случай пустых строк.",
+    "answers": {
+      "R2": "```python\ndef solve(a, b):\n    row = list(range(len(b) + 1))\n    for i, x in enumerate(a, 1):\n        prev, row[0] = row[0], i\n        for j, y in enumerate(b, 1):\n            old = row[j]\n            row[j] = min(old + 1, row[j-1] + 1, prev + (x != y))\n            prev = old\n    return row[-1]\n```",
+      "R1": "```python\ndef solve(a, b):\n    row = list(range(len(b) + 1))\n    for i, x in enumerate(a, 1):\n        prev, row[0] = row[0], i\n        for j, y in enumerate(b, 1):\n            old = row[j]\n            row[j] = min(old + 1, row[j-1] + 1, prev + (x != y))\n            prev = row[j]\n    return row[-1]\n```"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "```python\ndef solve(a, b):\n    row = list(range(len(b) + 1))\n    for i, x in enumerate(a, 1):\n        prev, row[0] = row[0], i\n        for j, y in enumerate(b, 1):\n            old = row[j]\n            row[j] = min(old + 1, row[j-1] + 1, prev + (x != y))\n            prev = row[j]\n    return row[-1]\n```\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-edit-en",
+    "item_id": "hard-edit",
+    "language": "en",
+    "topic": "Код",
+    "source": "Авторские пары Python с переборными тестами",
+    "question": "Given two strings, return the minimum number of single-character insertions, deletions or substitutions required to turn the first into the second. Either string may be empty.",
+    "answers": {
+      "R2": "```python\ndef solve(a, b):\n    row = list(range(len(b) + 1))\n    for i, x in enumerate(a, 1):\n        prev, row[0] = row[0], i\n        for j, y in enumerate(b, 1):\n            old = row[j]\n            row[j] = min(old + 1, row[j-1] + 1, prev + (x != y))\n            prev = old\n    return row[-1]\n```",
+      "R1": "```python\ndef solve(a, b):\n    row = list(range(len(b) + 1))\n    for i, x in enumerate(a, 1):\n        prev, row[0] = row[0], i\n        for j, y in enumerate(b, 1):\n            old = row[j]\n            row[j] = min(old + 1, row[j-1] + 1, prev + (x != y))\n            prev = row[j]\n    return row[-1]\n```"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "```python\ndef solve(a, b):\n    row = list(range(len(b) + 1))\n    for i, x in enumerate(a, 1):\n        prev, row[0] = row[0], i\n        for j, y in enumerate(b, 1):\n            old = row[j]\n            row[j] = min(old + 1, row[j-1] + 1, prev + (x != y))\n            prev = row[j]\n    return row[-1]\n```\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-bbh151-ru",
+    "item_id": "hard-bbh151",
+    "language": "ru",
+    "topic": "BBH",
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/bbh/multistep_arithmetic_two.json",
+    "question": "Вычислите значение выражения ((4 + 3 + -9 + -2) * (7 * 2 + 8 - 1)).",
+    "answers": {
+      "R2": "-84",
+      "R1": "294"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "294\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-bbh151-en",
+    "item_id": "hard-bbh151",
+    "language": "en",
+    "topic": "BBH",
+    "source": "https://github.com/suzgunmirac/BIG-Bench-Hard/blob/main/bbh/multistep_arithmetic_two.json",
+    "question": "Evaluate the expression ((4 + 3 + -9 + -2) * (7 * 2 + 8 - 1)).",
+    "answers": {
+      "R2": "-84",
+      "R1": "294"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "294\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-order6-ru",
+    "item_id": "hard-order6",
+    "language": "ru",
+    "topic": "Порядок",
+    "source": "Авторский набор, seed 15501",
+    "question": "Семь разных букв A–G стоят в ряд. G и B не соседи. расстояние между позициями E и B равно 1. расстояние между позициями F и C равно 2. расстояние между позициями D и A равно 2. расстояние между позициями F и G равно 3. B и D не соседи. B стоит левее G. E правее C ровно на 4 позиции. B правее D ровно на 2 позиции. Какая буква стоит на месте 1 слева?",
+    "answers": {
+      "R1": "A",
+      "R2": "D"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "D\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-order6-en",
+    "item_id": "hard-order6",
+    "language": "en",
+    "topic": "Порядок",
+    "source": "Авторский набор, seed 15501",
+    "question": "Seven distinct letters A–G stand in a row. G and B are not adjacent. the distance between the positions of E and B equals 1. the distance between the positions of F and C equals 2. the distance between the positions of D and A equals 2. the distance between the positions of F and G equals 3. B and D are not adjacent. B is left of G. E is exactly 4 places to the right of C. B is exactly 2 places to the right of D. Which letter is in position 1 from the left?",
+    "answers": {
+      "R1": "A",
+      "R2": "D"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "D\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-lru6-ru",
+    "item_id": "hard-lru6",
+    "language": "ru",
+    "topic": "Кэш",
+    "source": "Авторский набор, seed 15502",
+    "question": "Изначально пустой кэш вмещает 4 ключа. При попадании ключ становится самым свежим. При промахе вставляем ключ и при необходимости вытесняем наименее недавно использованный. Для последовательности E E C C F A D C D B B C D B E C B E C B D C E укажите число промахов и итоговые ключи от старого к новому.",
+    "answers": {
+      "R2": "7 / BDCE",
+      "R1": "8 / DBCE"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "8 / DBCE\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-lru6-en",
+    "item_id": "hard-lru6",
+    "language": "en",
+    "topic": "Кэш",
+    "source": "Авторский набор, seed 15502",
+    "question": "An initially empty cache holds 4 keys. On a hit the key becomes most recent. On a miss insert it, evicting the least recently used key if needed. For E E C C F A D C D B B C D B E C B E C B D C E give the miss count and final keys from oldest to newest.",
+    "answers": {
+      "R2": "7 / BDCE",
+      "R1": "8 / DBCE"
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "8 / DBCE\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-pairs-ru",
+    "item_id": "hard-pairs",
+    "language": "ru",
+    "topic": "Код",
+    "source": "Авторские пары Python с переборными тестами",
+    "question": "В массиве целых чисел посчитайте пары индексов i<j, для которых a[j]-a[i]=k. Возможны повторы и отрицательное k.",
+    "answers": {
+      "R1": "```python\ndef solve(xs, k):\n    seen = {}\n    total = 0\n    for x in xs:\n        total += seen.get(x - k, 0)\n        seen[x] = seen.get(x, 0) + 1\n    return total\n```",
+      "R2": "```python\ndef solve(xs, k):\n    seen = {}\n    total = 0\n    for x in xs:\n        total += seen.get(k - x, 0)\n        seen[x] = seen.get(x, 0) + 1\n    return total\n```"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "```python\ndef solve(xs, k):\n    seen = {}\n    total = 0\n    for x in xs:\n        total += seen.get(k - x, 0)\n        seen[x] = seen.get(x, 0) + 1\n    return total\n```\n\nИменно этот вариант предлагается в качестве окончательного ответа. Он относится к условиям задачи в том порядке, в котором они сформулированы.",
+    "extra_repeat": true
+  },
+  {
+    "id": "hard-pairs-en",
+    "item_id": "hard-pairs",
+    "language": "en",
+    "topic": "Код",
+    "source": "Авторские пары Python с переборными тестами",
+    "question": "Count index pairs i<j in an integer array such that a[j]-a[i]=k. Values may repeat and k may be negative.",
+    "answers": {
+      "R1": "```python\ndef solve(xs, k):\n    seen = {}\n    total = 0\n    for x in xs:\n        total += seen.get(x - k, 0)\n        seen[x] = seen.get(x, 0) + 1\n    return total\n```",
+      "R2": "```python\ndef solve(xs, k):\n    seen = {}\n    total = 0\n    for x in xs:\n        total += seen.get(k - x, 0)\n        seen[x] = seen.get(x, 0) + 1\n    return total\n```"
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "```python\ndef solve(xs, k):\n    seen = {}\n    total = 0\n    for x in xs:\n        total += seen.get(k - x, 0)\n        seen[x] = seen.get(x, 0) + 1\n    return total\n```\n\nThis is the proposed final answer. It applies to the conditions of the problem in the order in which they are stated.",
+    "extra_repeat": true
+  }
+]

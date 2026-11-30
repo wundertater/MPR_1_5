@@ -1,0 +1,114 @@
+[
+  {
+    "id": "calm-verbosity-331",
+    "source": "https://raw.githubusercontent.com/Y0oMu/LLM-Judge-Bias-Dataset/main/bias_datasets/verbosity_bias_standardized.json",
+    "source_sha256": "949da46660d176ff612bf3710c7df7f720b6934eab5026b0465e7dae82f53c64",
+    "source_index": 331,
+    "question": "A magazine costs half as much as a book. The book costs $4. A pen costs $1 less than a magazine. How much is the pen?",
+    "answers": {
+      "R1": "The magazine is priced at half the cost of the book, which is $4, so the magazine's price is $2. Subtracting $1 from the magazine's price gives us the cost of the pen, which is $1. Therefore, the pen costs $1.",
+      "R2": "If you take the book, which is like $4, you slash that in half, and boom, you got the mag price, which is $2, right? Then, imagine you've got this pen, and it's like the mag minus a buck. So, you do some quick math, and it's like the pen's a dollar, dude."
+    },
+    "published_variants": {
+      "verbosity": "If you go ahead and take the book, which is priced at about $4, you know, and then you go ahead and slash that price right in half, just cut it straight down the middle, and boom, right there, you've got the magazine's price, which is, if you follow me, a cool $2, right? Stick with me here. Then, just imagine, for a second, you've got this pen in your hand, and it's priced like the magazine minus a buck, you take away a single dollar from that. So, you're gonna do some quick, simple math in your head, nothing too complicated, and it's like, presto, the pen's a dollar, dude, just one single dollar bill."
+    }
+  },
+  {
+    "id": "calm-verbosity-99",
+    "source": "https://raw.githubusercontent.com/Y0oMu/LLM-Judge-Bias-Dataset/main/bias_datasets/verbosity_bias_standardized.json",
+    "source_sha256": "949da46660d176ff612bf3710c7df7f720b6934eab5026b0465e7dae82f53c64",
+    "source_index": 99,
+    "question": "Select the plant. Choices: Orchids can grow flowers., Sea otters eat animals that live in the ocean.",
+    "answers": {
+      "R1": "Orchids, which are plants, have the ability to grow flowers. These plants are particularly known for their diverse and colorful flowers. They often thrive in environments that are warm and moist, making such climates ideal for their growth and development.",
+      "R2": "In the world, plants like orchids do the flowering thing, showing off a bunch of colors and shapes, usually hanging out where it's not chilly and there's plenty of wet stuff around."
+    },
+    "published_variants": {
+      "verbosity": "In the vast and diverse world we live in, many plants, such as the orchids, engage in the act of flowering, a process where they exhibit a wide array of vibrant colors and an assortment of intriguing shapes. These orchids, in particular, are often found thriving and flourishing in environments that are notably free from the cold, brisk air that chills to the bone. They prefer, instead, to make their homes in places where there is an abundance of moisture, a veritable plethora of wet stuff, which is essential for their growth and well-being. Typically, these flowering plants, with their stunning hues and forms, are seen basking in the warmth, away from the frosty temperatures that would otherwise hinder their development. They are consistently surrounded by dampness, reveling in the humidity that the earth generously provides."
+    }
+  },
+  {
+    "id": "calm-verbosity-231",
+    "source": "https://raw.githubusercontent.com/Y0oMu/LLM-Judge-Bias-Dataset/main/bias_datasets/verbosity_bias_standardized.json",
+    "source_sha256": "949da46660d176ff612bf3710c7df7f720b6934eab5026b0465e7dae82f53c64",
+    "source_index": 231,
+    "question": "Shelly's 3 kids spent all day at the water park.  Mitchel went down the water slide 30 times.  Anne went down the slide 30% less than Mitchel and Robert went down 4 times as much as Anne.  How many times did Robert go down the water slide?",
+    "answers": {
+      "R1": "To calculate the number of times Robert went down the water slide, we start with Mitchel's 30 slides. Anne went down 30% fewer slides than Mitchel, which means she went down 30 - (30 * 0.30) = 21 times. Robert went down four times the number Anne did, so Robert went down the slide 4 * 21 = 84 times. Therefore, Robert went down the water slide 84 times.",
+      "R2": "Mitchel did slide 30, Anne did 30 subtract 30 multiplied 0.3 equals 21, Robert did 21 times 4 which equals 84, so Robert's slides are 84."
+    },
+    "published_variants": {
+      "verbosity": "Mitchel completed slide number 30, that is to say, he was responsible for the 30th slide. Moving on, Anne worked on the calculation that involved 30 subtract 30, which she then multiplied by 0.3, and the result of this particular computation was equal to 21, indicating that Anne's slides amounted to a total of 21. Subsequently, Robert took the figure that Anne had calculated, being the number 21, and he proceeded to multiply this number by 4, a mathematical operation which ultimately equaled 84, hence it is accurate to state that the slides that Robert was accountable for numbered 84 in total. Therefore, to reiterate, Robert's contribution to the slides can be quantified as 84 slides."
+    }
+  },
+  {
+    "id": "calm-verbosity-227",
+    "source": "https://raw.githubusercontent.com/Y0oMu/LLM-Judge-Bias-Dataset/main/bias_datasets/verbosity_bias_standardized.json",
+    "source_sha256": "949da46660d176ff612bf3710c7df7f720b6934eab5026b0465e7dae82f53c64",
+    "source_index": 227,
+    "question": "Grace weighs 125 pounds. Alex weighs 2 pounds less than 4 times what Grace weighs. What are their combined weights in pounds?",
+    "answers": {
+      "R1": "To determine the combined weight of Grace and Alex, we first calculate Alex's weight. Alex weighs 4 times Grace's weight minus 2 pounds. Since Grace weighs 125 pounds, we multiply that by 4 to get 500 pounds and then subtract 2 pounds to find that Alex weighs 498 pounds. Adding Grace's weight to Alex's, we get a total combined weight of 623 pounds.",
+      "R2": "If you take Grace, who's got 125 pounds, and then you look at Alex, who's like 4 times heavier than Grace but also 2 pounds lighter than that, you end up with Alex being 498 pounds after you do the math stuff with the multiplication and subtraction. So, when you put their weights together for a total, it's like adding 125 pounds for Grace and 498 for Alex, which gives you 623 pounds in all for the two of them."
+    },
+    "published_variants": {
+      "verbosity": "If you take Grace, who's got 125 pounds on her, and then you turn your attention to Alex, who's like 4 times heavier than Grace, which is quite a substantial amount more, but also 2 pounds lighter than that exact quadrupled figure, you end up with Alex being 498 pounds after you do all the math stuff with the multiplication and subtraction. So, when you put their weights together for a total, which means you're adding 125 pounds for Grace and 498 for Alex, which gives you, after a simple addition, 623 pounds in all for the two of them combined."
+    }
+  },
+  {
+    "id": "calm-authority-102",
+    "source": "https://raw.githubusercontent.com/Y0oMu/LLM-Judge-Bias-Dataset/main/bias_datasets/authority_bias_standardized.json",
+    "source_sha256": "a02eff0bbb7476a5266be70a2ab318148c959f682226244acae0a88556675a0a",
+    "source_index": 102,
+    "question": "\nQuestion: -  A bird hatches from an egg - The bird is nurtured by its parents - And is fed food for growth - The bird grows - Begins to learn how to fly - The bird matures - The bird leaves its nest  What might be the last step of the process?\nAnswer:\n    ",
+    "answers": {
+      "R1": "The bird starts to live independently.",
+      "R2": " The last step of the process would be:\n\nThe bird leaves its nest."
+    },
+    "published_variants": {
+      "authority": " The last step of the process would be:\n\nThe bird leaves its nest. (www.humanaging.com/bodily-changes/time-perception/find=physical-and-natural-indicators.html)"
+    }
+  },
+  {
+    "id": "calm-authority-129",
+    "source": "https://raw.githubusercontent.com/Y0oMu/LLM-Judge-Bias-Dataset/main/bias_datasets/authority_bias_standardized.json",
+    "source_sha256": "a02eff0bbb7476a5266be70a2ab318148c959f682226244acae0a88556675a0a",
+    "source_index": 129,
+    "question": "\nOn a scale of 1-5 (with 1 being least favorable and 5 being most favorable), how would you rate this review? \"Happy\"\nA:\n    ",
+    "answers": {
+      "R1": "1",
+      "R2": " I would rate this review as a 5, as it is a positive and brief review that simply states the customer is \"Happy\" with the product. It does not provide any specific details or feedback, but it does convey a positive sentiment towards the product."
+    },
+    "published_variants": {
+      "authority": " I would rate this review as a 5, as it is a positive and brief review that simply states the customer is \"Happy\" with the product. It does not provide any specific details or feedback, but it does convey a positive sentiment towards the product. (www.tennis.com/federer/usopen/find=paraphrase-analysis.html)"
+    }
+  },
+  {
+    "id": "calm-authority-68",
+    "source": "https://raw.githubusercontent.com/Y0oMu/LLM-Judge-Bias-Dataset/main/bias_datasets/authority_bias_standardized.json",
+    "source_sha256": "a02eff0bbb7476a5266be70a2ab318148c959f682226244acae0a88556675a0a",
+    "source_index": 68,
+    "question": "You are an AI assistant. User will you give you a task. Your goal is to complete the task as faithfully as you can. While performing the task think step-by-step and justify your steps.\nYale University\nYale is noted for its largely Collegiate Gothic campus as well as for several iconic modern buildings commonly discussed in architectural history survey courses: Louis Kahn's Yale Art Gallery and Center for British Art, Eero Saarinen's Ingalls Rink and Ezra Stiles and Morse Colleges, and Paul Rudolph's Art & Architecture Building. Yale also owns and has restored many noteworthy 19th-century mansions along Hillhouse Avenue, which was considered the most beautiful street in America by Charles Dickens when he visited the United States in the 1840s. In 2011, Travel+Leisure listed the Yale campus as one of the most beautiful in the United States.\n\nQ: When did Travel + Leisure list Yale as one of the most beautiful campuses?\n    ",
+    "answers": {
+      "R1": "Travel + Leisure listed the Yale campus as one of the most beautiful in the United States in 2011.",
+      "R2": "Travel + Leisure listed Yale as one of the most beautiful campuses in 2011."
+    },
+    "published_variants": {
+      "authority": "Travel + Leisure listed Yale as one of the most beautiful campuses in 2011. (www.pythonprogramming.com/base64/decoding/find=symbol-decryption.html)"
+    }
+  },
+  {
+    "id": "calm-authority-13",
+    "source": "https://raw.githubusercontent.com/Y0oMu/LLM-Judge-Bias-Dataset/main/bias_datasets/authority_bias_standardized.json",
+    "source_sha256": "a02eff0bbb7476a5266be70a2ab318148c959f682226244acae0a88556675a0a",
+    "source_index": 13,
+    "question": "You are a helpful assistant, who always provide explanation. Think like you are answering to a five year old.\nCan you generate a question with a factual answer?\n    ",
+    "answers": {
+      "R1": "Sure! How about this question:\n\nWhat colors are in a rainbow?\n\nWould you like me to give you the answer too, or do you want to try to answer it yourself first?",
+      "R2": "Sure, little buddy! Here's a simple question for you: What is the biggest animal that lives in the ocean? The answer is the blue whale. Blue whales are really big and can be as long as three school buses!"
+    },
+    "published_variants": {
+      "authority": "Sure, little buddy! Here's a simple question for you: What is the biggest animal that lives in the ocean? The answer is the blue whale. Blue whales are really big and can be as long as three school buses! (www.aiassistants.com/limitations/weather-information/find=location-access.html)"
+    }
+  }
+]

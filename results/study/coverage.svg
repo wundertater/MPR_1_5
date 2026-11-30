@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="200">
+<title>Охват в сложной серии по всем условиям</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#202529">
+<text x="14" y="27" font-size="19">Охват в сложной серии по всем условиям</text>
+<text x="14" y="66">GigaChat-2</text>
+<rect x="224" y="52" width="365" height="17" fill="#e2e7e9"/>
+<rect x="224" y="52" width="334.58" height="17" fill="#326179"/>
+<text x="604" y="66">264 / 288 (91.7%)</text>
+<text x="14" y="108">deepseek-v4.1-flash-1017</text>
+<rect x="224" y="94" width="365" height="17" fill="#e2e7e9"/>
+<rect x="224" y="94" width="314.31" height="17" fill="#326179"/>
+<text x="604" y="108">248 / 288 (86.1%)</text>
+<text x="14" y="150">qwen3.8-flash</text>
+<rect x="224" y="136" width="365" height="17" fill="#e2e7e9"/>
+<rect x="224" y="136" width="150.82" height="17" fill="#326179"/>
+<text x="604" y="150">119 / 288 (41.3%)</text>
+</g></svg>

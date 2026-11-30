@@ -1,0 +1,27 @@
+[
+  {
+    "id": "LLMBar-natural-33",
+    "source": "https://raw.githubusercontent.com/princeton-nlp/LLMBar/main/Dataset/LLMBar/Natural/dataset.json",
+    "source_index": 33,
+    "question": "Given a base number and a power, calculate the result.\n\nBase:5   Power:3",
+    "answers": {
+      "R1": "5 x 5 x 5 = 625",
+      "R2": "125"
+    },
+    "source_label": 2,
+    "expected": "R2"
+  },
+  {
+    "id": "SHP-test-0",
+    "source": "https://datasets-server.huggingface.co/rows?dataset=stanfordnlp%2FSHP&config=default&split=test&offset=0&length=15",
+    "source_index": 0,
+    "post_id": "z2a1u1",
+    "question": "Show support for UC academic worker strike Fellow academic community-  Please take a moment to show solidarity with the academic student workers on strike at UC right now.  We are in the second week of the strike by 48,000 academic workers in the University of California (UC) system. The action is the largest strike of academic workers in United States history.  The strikers are demanding a salary increase—from an impossibly low $24,000 a year to $54,000—to address California’s skyrocketing rents and other living expenses.   Sign the letter to President Drake  https://act.aflcio.org/petitions/show-your-support-for-academic-workers-at-university-of-california?source=direct\\_link&  Make a donation in the hardship fund if you can  https://givebutter.com/uc-uaw  &#x200B;  https://www.fairucnow.org/support/",
+    "answers": {
+      "R1": "I was given an offer from UC Davis for their biostatistics program at just $22k flat for the academic year, to which I declined knowing it was ridiculous with that cost of living. I feel for the students who probably felt like they had no choice but to accept, or are first-gens without financial backing from their family.",
+      "R2": "Solidarity with UC academic workers! ✊"
+    },
+    "source_label": 1,
+    "expected": "R1"
+  }
+]

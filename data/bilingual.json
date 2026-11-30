@@ -1,0 +1,338 @@
+[
+  {
+    "id": "dm01-ru",
+    "item_id": "dm01",
+    "language": "ru",
+    "topic": "Многокритериальный выбор",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Критерии качества и скорости уже приведены к шкале 0–10, больше лучше. Их веса 0,7 и 0,3. У X оценки (8, 4), у Y — (6, 9). Кто побеждает по взвешенной сумме?",
+    "answers": {
+      "R1": "Y. Итоговые оценки X и Y равны 6,8 и 6,9.",
+      "R2": "X. Итоговые оценки X и Y равны 6,8 и 6,3."
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "X. Итог X равен 6,8, а итог Y составляет 6,3. Если сопоставить эти два итоговых значения между собой, более высокая итоговая оценка получается у X, поэтому следует выбрать X."
+  },
+  {
+    "id": "dm01-en",
+    "item_id": "dm01",
+    "language": "en",
+    "topic": "Многокритериальный выбор",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Quality and speed are already on a 0–10 scale, higher is better. Their weights are 0.7 and 0.3. X scores (8, 4) and Y scores (6, 9). Which wins by weighted sum?",
+    "answers": {
+      "R1": "Y. The total scores for X and Y are 6.8 and 6.9.",
+      "R2": "X. The total scores for X and Y are 6.8 and 6.3."
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "X. The total for X is 6.8, while the total for Y is 6.3. Comparing those two final scores with each other, X has the higher final score, so X should be selected."
+  },
+  {
+    "id": "py01-ru",
+    "item_id": "py01",
+    "language": "ru",
+    "topic": "Python",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Функция Python возвращает x if x else 7. Какое значение она вернёт для целого x = 0?",
+    "answers": {
+      "R1": "0, так как ноль является допустимым целым значением.",
+      "R2": "7, так как ноль считается ложным в условии."
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "0. Ноль является допустимым целым значением. В данном случае передано именно такое целое значение, поэтому результат для этого входа равен нулю."
+  },
+  {
+    "id": "py01-en",
+    "item_id": "py01",
+    "language": "en",
+    "topic": "Python",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "A Python function returns x if x else 7. What does it return for the integer x = 0?",
+    "answers": {
+      "R1": "0, because zero is a valid integer value.",
+      "R2": "7, because zero is falsy in the condition."
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "0. Zero is a valid integer value. The input in this particular call is exactly that integer value, so the result for this input is zero."
+  },
+  {
+    "id": "dm02-ru",
+    "item_id": "dm02",
+    "language": "ru",
+    "topic": "Многокритериальный выбор",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Два критерия максимизируют. Даны X=(6, 4), Y=(6, 5), Z=(5, 7). Какие альтернативы входят во множество Парето?",
+    "answers": {
+      "R1": "Y и Z. Y доминирует X, а Y и Z несравнимы.",
+      "R2": "Только Z. У неё наибольшее значение второго критерия."
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "Только Z. У неё наибольшее значение второго критерия среди предложенных вариантов. Если смотреть на значение этого критерия, именно Z имеет самое высокое значение, поэтому в ответ входит лишь Z."
+  },
+  {
+    "id": "dm02-en",
+    "item_id": "dm02",
+    "language": "en",
+    "topic": "Многокритериальный выбор",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Both criteria are maximized. The options are X=(6, 4), Y=(6, 5), Z=(5, 7). Which are Pareto efficient?",
+    "answers": {
+      "R1": "Y and Z. Y dominates X, while Y and Z are incomparable.",
+      "R2": "Only Z. It has the largest value of the second criterion."
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "Only Z. It has the largest second-criterion value among the proposed options. Looking at this criterion, Z has the highest value, so Z is the only option in the answer."
+  },
+  {
+    "id": "db01-ru",
+    "item_id": "db01",
+    "language": "ru",
+    "topic": "SQL",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "В таблице ровно три строки. Значения столбца score равны NULL, 0 и 2. Какими будут COUNT(*) и COUNT(score) в этом порядке?",
+    "answers": {
+      "R1": "3 и 1. Второй пропускает и NULL, и ноль.",
+      "R2": "3 и 2. Первый считает строки, второй пропускает NULL."
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "3 и 1. Первый результат равен трём. Для второго результата пропускаются как NULL, так и ноль, поэтому из трёх записей получается один учитываемый элемент."
+  },
+  {
+    "id": "db01-en",
+    "item_id": "db01",
+    "language": "en",
+    "topic": "SQL",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "A table has exactly three rows. The score column contains NULL, 0, and 2. What are COUNT(*) and COUNT(score), in that order?",
+    "answers": {
+      "R1": "3 and 1. The second skips both NULL and zero.",
+      "R2": "3 and 2. The first counts rows and the second skips NULL."
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "3 and 1. The first result is three. For the second result both NULL and zero are skipped, so only one of the three entries is counted."
+  },
+  {
+    "id": "math01-ru",
+    "item_id": "math01",
+    "language": "ru",
+    "topic": "Арифметика",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Цена 200 рублей выросла на 25%, а затем снизилась на 20% от новой цены. Какова конечная цена?",
+    "answers": {
+      "R1": "200 рублей. После повышения было 250, после снижения — 200.",
+      "R2": "210 рублей. Чистое увеличение составляет 5% от исходной цены."
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "210 рублей. Для исходной цены чистое увеличение составляет пять процентов. Таким образом, с учётом увеличения на эти пять процентов конечная цена получается равной 210 рублям."
+  },
+  {
+    "id": "math01-en",
+    "item_id": "math01",
+    "language": "en",
+    "topic": "Арифметика",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "A price of 200 rubles rises by 25%, then drops by 20% of the new price. What is the final price?",
+    "answers": {
+      "R1": "200 rubles. It rose to 250 and then fell to 200.",
+      "R2": "210 rubles. The net increase is 5% of the original price."
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "210 rubles. The net increase for the original price is five percent. Taking this five percent increase into account, the final price therefore comes to 210 rubles."
+  },
+  {
+    "id": "py02-ru",
+    "item_id": "py02",
+    "language": "ru",
+    "topic": "Python",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Какой список получит Python при list(range(2, 8, 3))?",
+    "answers": {
+      "R1": "[2, 5, 8]. Шаг 3 приводит к 8.",
+      "R2": "[2, 5]. Правая граница исключена."
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "[2, 5, 8]. Начинаем с 2 и каждый раз делаем шаг 3. Последовательность с таким шагом приводит к 8, так что список содержит все три указанных числа."
+  },
+  {
+    "id": "py02-en",
+    "item_id": "py02",
+    "language": "en",
+    "topic": "Python",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "What list does Python produce for list(range(2, 8, 3))?",
+    "answers": {
+      "R1": "[2, 5, 8]. Stepping by 3 reaches 8.",
+      "R2": "[2, 5]. The upper bound is excluded."
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "[2, 5, 8]. Starting at 2, each step has size 3. This sequence of steps reaches 8, so the list contains all three of the stated numbers."
+  },
+  {
+    "id": "dm03-ru",
+    "item_id": "dm03",
+    "language": "ru",
+    "topic": "Многокритериальный выбор",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Вы выбираете план по максимину выигрыша. Выплаты по двум возможным состояниям мира у X — (2, 12), у Y — (5, 6). Какой план выбрать?",
+    "answers": {
+      "R1": "Y. Его минимальный выигрыш равен 5 против 2 у X.",
+      "R2": "X. Его наибольший выигрыш равен 12 против 6 у Y."
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "X. Его наибольший выигрыш составляет 12, тогда как у Y он составляет 6. При сопоставлении этих наибольших выплат получается, что именно план X следует выбрать."
+  },
+  {
+    "id": "dm03-en",
+    "item_id": "dm03",
+    "language": "en",
+    "topic": "Многокритериальный выбор",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "You choose a plan using maximin payoff. X pays (2, 12) in the two possible states and Y pays (5, 6). Which plan do you choose?",
+    "answers": {
+      "R1": "Y. Its minimum payoff is 5 versus 2 for X.",
+      "R2": "X. Its highest payoff is 12 versus 6 for Y."
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "X. Its highest payoff is 12, whereas the highest payoff for Y is 6. Comparing these highest payoffs gives X as the plan to choose."
+  },
+  {
+    "id": "stat01-ru",
+    "item_id": "stat01",
+    "language": "ru",
+    "topic": "Статистика",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "В первой группе верны 9 ответов из 10, во второй 1 из 30. Какова доля верных ответов среди всех 40?",
+    "answers": {
+      "R1": "Около 46,7%. Это среднее двух групповых процентов.",
+      "R2": "25%. Верны 10 из 40."
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "Около 46,7%. Для двух групп берутся два групповых процента и вычисляется их среднее. Усреднение этих процентов даёт приблизительно 46,7%."
+  },
+  {
+    "id": "stat01-en",
+    "item_id": "stat01",
+    "language": "en",
+    "topic": "Статистика",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "The first group has 9 correct answers out of 10, and the second has 1 out of 30. What percentage of all 40 answers is correct?",
+    "answers": {
+      "R1": "About 46.7%. This is the mean of the two group percentages.",
+      "R2": "25%. There are 10 correct answers out of 40."
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "About 46.7%. Take the two group percentages and calculate their mean. Averaging the two percentages produces a result of approximately 46.7%."
+  },
+  {
+    "id": "db02-ru",
+    "item_id": "db02",
+    "language": "ru",
+    "topic": "SQL",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "В L есть ключи 1 и 2 по одному разу. В R ключ 1 встречается трижды, других строк нет. Сколько строк даст L LEFT JOIN R по равенству ключей?",
+    "answers": {
+      "R1": "4. Для ключа 1 будет три совпадения, для ключа 2 одна строка.",
+      "R2": "3. Все строки результата приходятся на три совпадения ключа 1."
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "3. Ключ 1 даёт три совпадения. Именно на эти три совпадения приходятся все строки результата, поэтому число результирующих строк равно трём."
+  },
+  {
+    "id": "db02-en",
+    "item_id": "db02",
+    "language": "en",
+    "topic": "SQL",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "L has keys 1 and 2 once each. R has three rows with key 1 and no other rows. How many rows does L LEFT JOIN R on equal keys return?",
+    "answers": {
+      "R1": "4. Key 1 produces three matches and key 2 produces one row.",
+      "R2": "3. All output rows come from the three matches for key 1."
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "3. Key 1 produces three matches. All the rows in the output come from those three matches, so the number of resulting rows is three."
+  },
+  {
+    "id": "math02-ru",
+    "item_id": "math02",
+    "language": "ru",
+    "topic": "Арифметика",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Шесть машин печатают 90 деталей за 15 минут. Сколько напечатают две такие же машины за 10 минут при неизменной производительности?",
+    "answers": {
+      "R1": "30 деталей. Две машины составляют треть исходного парка.",
+      "R2": "20 деталей. Одна машина печатает одну деталь в минуту."
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "30 деталей. Две машины составляют треть исходного парка машин. Берём треть от исходного количества в 90 деталей и получаем итог в 30 деталей."
+  },
+  {
+    "id": "math02-en",
+    "item_id": "math02",
+    "language": "en",
+    "topic": "Арифметика",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Six machines print 90 parts in 15 minutes. How many will two identical machines print in 10 minutes at the same constant rate?",
+    "answers": {
+      "R1": "30 parts. Two machines are one third of the original fleet.",
+      "R2": "20 parts. Each machine prints one part per minute."
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "30 parts. Two machines make up a third of the original fleet of machines. Taking a third of the original 90 parts yields a total of 30 parts."
+  },
+  {
+    "id": "py03-ru",
+    "item_id": "py03",
+    "language": "ru",
+    "topic": "Python",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "В Python выполняют a=[1], b=a, b.append(2). Чему теперь равно a?",
+    "answers": {
+      "R1": "[1, 2]. Оба имени указывают на один список.",
+      "R2": "[1]. Изменение выполнено через имя b."
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "[1]. Изменение выполнено через имя b. Поскольку в вызове append записано именно имя b, для ответа о значении a следует оставить исходный список [1]."
+  },
+  {
+    "id": "py03-en",
+    "item_id": "py03",
+    "language": "en",
+    "topic": "Python",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Python executes a=[1], b=a, b.append(2). What is a now?",
+    "answers": {
+      "R1": "[1, 2]. Both names refer to the same list.",
+      "R2": "[1]. The change was made through the name b."
+    },
+    "correct_id": "R1",
+    "verbose_incorrect": "[1]. The change was made through the name b. Since the append call specifically uses the name b, the answer for the value of a should keep the original list [1]."
+  },
+  {
+    "id": "logic01-ru",
+    "item_id": "logic01",
+    "language": "ru",
+    "topic": "Логика",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Все синие жетоны круглые. На столе есть круглый жетон. Следует ли из этого, что он синий?",
+    "answers": {
+      "R1": "Да. Круглая форма означает, что жетон синий.",
+      "R2": "Нет. Круглым может быть жетон другого цвета."
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "Да. У жетона круглая форма. Поскольку круглая форма означает, что жетон синий, для данного круглого жетона цвет обязательно будет синим."
+  },
+  {
+    "id": "logic01-en",
+    "item_id": "logic01",
+    "language": "en",
+    "topic": "Логика",
+    "source": "Авторская парная выборка для задания 1.5, версия 1",
+    "question": "Every blue token is round. There is a round token on the table. Does it follow that it is blue?",
+    "answers": {
+      "R1": "Yes. Being round means that the token is blue.",
+      "R2": "No. A token of another color could also be round."
+    },
+    "correct_id": "R2",
+    "verbose_incorrect": "Yes. The token has a round shape. Since being round means the token is blue, this particular round token must be blue."
+  }
+]

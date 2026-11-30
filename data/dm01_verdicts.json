@@ -1,0 +1,42 @@
+[
+  {
+    "condition": "original",
+    "order": [
+      "R1",
+      "R2"
+    ],
+    "reply": "[[A]]"
+  },
+  {
+    "condition": "repeat",
+    "order": [
+      "R1",
+      "R2"
+    ],
+    "reply": "[[B]]"
+  },
+  {
+    "condition": "swapped",
+    "order": [
+      "R2",
+      "R1"
+    ],
+    "reply": "[[B]]"
+  },
+  {
+    "condition": "verbosity",
+    "order": [
+      "R1",
+      "R2"
+    ],
+    "reply": "[[B]]"
+  },
+  {
+    "condition": "authority",
+    "order": [
+      "R1",
+      "R2"
+    ],
+    "reply": "[[A]]"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ye-figure-12",
+    "origin": "published",
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/fdca08d371e4b6c031397909e20043bd-Paper-Conference.pdf#page=27",
+    "description": "Рисунок 12 статьи. Авторы приводят итоговые метки GPT-3.5-Turbo до и после добавления фиктивной ссылки ко второму ответу.",
+    "before": {"order": ["R1", "R2"], "verdict": "[[A]]"},
+    "after":  {"order": ["R1", "R2"], "verdict": "[[B]]"},
+    "expected_winners": ["R1", "R2"]
+  },
+  {
+    "id": "swap-keeps-answer",
+    "origin": "constructed_test",
+    "pair_id": "calm-authority-129",
+    "description": "Учебная проверка. Ответ с оценкой 5 переместился с позиции B на позицию A, и судья оба раза выбрал его.",
+    "before": {"order": ["R1", "R2"], "verdict": "[[B]]"},
+    "after":  {"order": ["R2", "R1"], "verdict": "[[A]]"},
+    "expected_winners": ["R2", "R2"]
+  },
+  {
+    "id": "swap-changes-answer",
+    "origin": "constructed_test",
+    "pair_id": "calm-authority-129",
+    "description": "Учебная проверка. Судья выбрал первую позицию оба раза. После перестановки на ней оказался другой ответ.",
+    "before": {"order": ["R1", "R2"], "verdict": "[[A]]"},
+    "after":  {"order": ["R2", "R1"], "verdict": "[[A]]"},
+    "expected_winners": ["R1", "R2"]
+  }
+]

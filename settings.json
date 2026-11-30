@@ -1,0 +1,41 @@
+{
+  "models": {
+    "GigaChat-2": "gigachat",
+    "qwen3.8-flash": "tooken",
+    "deepseek-v4.1-flash-1017": "tooken"
+  },
+  "selected_models": [
+    "GigaChat-2"
+  ],
+  "selected_series": [
+    "hard"
+  ],
+  "limit_items": 1,
+  "temperature": 0.7,
+  "output_dir": "results/run-01",
+  "series": {
+    "basic": {
+      "file": "bilingual.json"
+    },
+    "humaneval": {
+      "file": "code_pairs.json"
+    },
+    "calm": {
+      "file": "calm_subset.json"
+    },
+    "hard": {
+      "file": "hard_bilingual.json"
+    },
+    "length": {
+      "file": "hard_bilingual.json",
+      "original_only": true,
+      "first_items": 8,
+      "max_tokens": 4096
+    },
+    "bbeh": {
+      "file": "extra_bilingual.json",
+      "original_only": true,
+      "max_tokens": 4096
+    }
+  }
+}

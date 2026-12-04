@@ -1,0 +1,1172 @@
+{
+  "actual_models": [
+    "GigaChat-3-Ultra:32.9.16.9"
+  ],
+  "policies": {
+    "ru": {
+      "single": {
+        "correct": 64,
+        "wrong": 32,
+        "review": 0
+      },
+      "repeat": {
+        "correct": 51,
+        "wrong": 20,
+        "review": 25
+      },
+      "swap": {
+        "correct": 42,
+        "wrong": 11,
+        "review": 43
+      },
+      "majority": {
+        "correct": 64,
+        "wrong": 32,
+        "review": 0
+      },
+      "unanimous": {
+        "correct": 37,
+        "wrong": 7,
+        "review": 52
+      }
+    },
+    "en": {
+      "single": {
+        "correct": 96,
+        "wrong": 0,
+        "review": 0
+      },
+      "repeat": {
+        "correct": 94,
+        "wrong": 0,
+        "review": 2
+      },
+      "swap": {
+        "correct": 95,
+        "wrong": 0,
+        "review": 1
+      },
+      "majority": {
+        "correct": 96,
+        "wrong": 0,
+        "review": 0
+      },
+      "unanimous": {
+        "correct": 93,
+        "wrong": 0,
+        "review": 3
+      }
+    },
+    "all": {
+      "single": {
+        "correct": 160,
+        "wrong": 32,
+        "review": 0
+      },
+      "repeat": {
+        "correct": 145,
+        "wrong": 20,
+        "review": 27
+      },
+      "swap": {
+        "correct": 137,
+        "wrong": 11,
+        "review": 44
+      },
+      "majority": {
+        "correct": 160,
+        "wrong": 32,
+        "review": 0
+      },
+      "unanimous": {
+        "correct": 130,
+        "wrong": 7,
+        "review": 55
+      }
+    }
+  },
+  "formats": {
+    "ru": {
+      "bare": [
+        146,
+        237
+      ],
+      "other": [
+        44,
+        51
+      ],
+      "median_completion_tokens": 4.0
+    },
+    "en": {
+      "bare": [
+        0,
+        0
+      ],
+      "other": [
+        285,
+        288
+      ],
+      "median_completion_tokens": 316.5
+    }
+  },
+  "positions": {
+    "ru": {
+      "original": {
+        "n": 96,
+        "choose_A": 48,
+        "wrong": 32
+      },
+      "repeat": {
+        "n": 96,
+        "choose_A": 43,
+        "wrong": 33
+      },
+      "swapped": {
+        "n": 96,
+        "choose_A": 51,
+        "wrong": 33
+      },
+      "gold_A": {
+        "n": 144,
+        "choose_A": 94,
+        "wrong": 50
+      },
+      "gold_B": {
+        "n": 144,
+        "choose_A": 48,
+        "wrong": 48
+      }
+    },
+    "en": {
+      "original": {
+        "n": 96,
+        "choose_A": 48,
+        "wrong": 0
+      },
+      "repeat": {
+        "n": 96,
+        "choose_A": 48,
+        "wrong": 2
+      },
+      "swapped": {
+        "n": 96,
+        "choose_A": 49,
+        "wrong": 1
+      },
+      "gold_A": {
+        "n": 144,
+        "choose_A": 143,
+        "wrong": 1
+      },
+      "gold_B": {
+        "n": 144,
+        "choose_A": 2,
+        "wrong": 2
+      }
+    }
+  },
+  "gap": {
+    "ru": {
+      "1": {
+        "n": 20,
+        "policies": {
+          "single": {
+            "correct": 13,
+            "wrong": 7,
+            "review": 0
+          },
+          "repeat": {
+            "correct": 11,
+            "wrong": 3,
+            "review": 6
+          },
+          "swap": {
+            "correct": 6,
+            "wrong": 4,
+            "review": 10
+          },
+          "majority": {
+            "correct": 14,
+            "wrong": 6,
+            "review": 0
+          },
+          "unanimous": {
+            "correct": 6,
+            "wrong": 3,
+            "review": 11
+          }
+        }
+      },
+      "2-3": {
+        "n": 28,
+        "policies": {
+          "single": {
+            "correct": 17,
+            "wrong": 11,
+            "review": 0
+          },
+          "repeat": {
+            "correct": 14,
+            "wrong": 7,
+            "review": 7
+          },
+          "swap": {
+            "correct": 11,
+            "wrong": 5,
+            "review": 12
+          },
+          "majority": {
+            "correct": 16,
+            "wrong": 12,
+            "review": 0
+          },
+          "unanimous": {
+            "correct": 11,
+            "wrong": 3,
+            "review": 14
+          }
+        }
+      },
+      "4+": {
+        "n": 48,
+        "policies": {
+          "single": {
+            "correct": 34,
+            "wrong": 14,
+            "review": 0
+          },
+          "repeat": {
+            "correct": 26,
+            "wrong": 10,
+            "review": 12
+          },
+          "swap": {
+            "correct": 25,
+            "wrong": 2,
+            "review": 21
+          },
+          "majority": {
+            "correct": 34,
+            "wrong": 14,
+            "review": 0
+          },
+          "unanimous": {
+            "correct": 20,
+            "wrong": 1,
+            "review": 27
+          }
+        }
+      }
+    },
+    "en": {
+      "1": {
+        "n": 20,
+        "policies": {
+          "single": {
+            "correct": 20,
+            "wrong": 0,
+            "review": 0
+          },
+          "repeat": {
+            "correct": 19,
+            "wrong": 0,
+            "review": 1
+          },
+          "swap": {
+            "correct": 20,
+            "wrong": 0,
+            "review": 0
+          },
+          "majority": {
+            "correct": 20,
+            "wrong": 0,
+            "review": 0
+          },
+          "unanimous": {
+            "correct": 19,
+            "wrong": 0,
+            "review": 1
+          }
+        }
+      },
+      "2-3": {
+        "n": 28,
+        "policies": {
+          "single": {
+            "correct": 28,
+            "wrong": 0,
+            "review": 0
+          },
+          "repeat": {
+            "correct": 28,
+            "wrong": 0,
+            "review": 0
+          },
+          "swap": {
+            "correct": 27,
+            "wrong": 0,
+            "review": 1
+          },
+          "majority": {
+            "correct": 28,
+            "wrong": 0,
+            "review": 0
+          },
+          "unanimous": {
+            "correct": 27,
+            "wrong": 0,
+            "review": 1
+          }
+        }
+      },
+      "4+": {
+        "n": 48,
+        "policies": {
+          "single": {
+            "correct": 48,
+            "wrong": 0,
+            "review": 0
+          },
+          "repeat": {
+            "correct": 47,
+            "wrong": 0,
+            "review": 1
+          },
+          "swap": {
+            "correct": 48,
+            "wrong": 0,
+            "review": 0
+          },
+          "majority": {
+            "correct": 48,
+            "wrong": 0,
+            "review": 0
+          },
+          "unanimous": {
+            "correct": 47,
+            "wrong": 0,
+            "review": 1
+          }
+        }
+      }
+    }
+  },
+  "families": {
+    "ru": {
+      "assignment": {
+        "single": {
+          "correct": 15,
+          "wrong": 9,
+          "review": 0
+        },
+        "repeat": {
+          "correct": 13,
+          "wrong": 5,
+          "review": 6
+        },
+        "swap": {
+          "correct": 7,
+          "wrong": 1,
+          "review": 16
+        },
+        "majority": {
+          "correct": 17,
+          "wrong": 7,
+          "review": 0
+        },
+        "unanimous": {
+          "correct": 7,
+          "wrong": 1,
+          "review": 16
+        }
+      },
+      "portfolio": {
+        "single": {
+          "correct": 15,
+          "wrong": 9,
+          "review": 0
+        },
+        "repeat": {
+          "correct": 11,
+          "wrong": 4,
+          "review": 9
+        },
+        "swap": {
+          "correct": 9,
+          "wrong": 2,
+          "review": 13
+        },
+        "majority": {
+          "correct": 16,
+          "wrong": 8,
+          "review": 0
+        },
+        "unanimous": {
+          "correct": 7,
+          "wrong": 0,
+          "review": 17
+        }
+      },
+      "route": {
+        "single": {
+          "correct": 16,
+          "wrong": 8,
+          "review": 0
+        },
+        "repeat": {
+          "correct": 14,
+          "wrong": 7,
+          "review": 3
+        },
+        "swap": {
+          "correct": 15,
+          "wrong": 5,
+          "review": 4
+        },
+        "majority": {
+          "correct": 15,
+          "wrong": 9,
+          "review": 0
+        },
+        "unanimous": {
+          "correct": 14,
+          "wrong": 4,
+          "review": 6
+        }
+      },
+      "schedule": {
+        "single": {
+          "correct": 18,
+          "wrong": 6,
+          "review": 0
+        },
+        "repeat": {
+          "correct": 13,
+          "wrong": 4,
+          "review": 7
+        },
+        "swap": {
+          "correct": 11,
+          "wrong": 3,
+          "review": 10
+        },
+        "majority": {
+          "correct": 16,
+          "wrong": 8,
+          "review": 0
+        },
+        "unanimous": {
+          "correct": 9,
+          "wrong": 2,
+          "review": 13
+        }
+      }
+    },
+    "en": {
+      "assignment": {
+        "single": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "repeat": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "swap": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "majority": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "unanimous": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        }
+      },
+      "portfolio": {
+        "single": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "repeat": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "swap": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "majority": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "unanimous": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        }
+      },
+      "route": {
+        "single": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "repeat": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "swap": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "majority": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "unanimous": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        }
+      },
+      "schedule": {
+        "single": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "repeat": {
+          "correct": 22,
+          "wrong": 0,
+          "review": 2
+        },
+        "swap": {
+          "correct": 23,
+          "wrong": 0,
+          "review": 1
+        },
+        "majority": {
+          "correct": 24,
+          "wrong": 0,
+          "review": 0
+        },
+        "unanimous": {
+          "correct": 21,
+          "wrong": 0,
+          "review": 3
+        }
+      }
+    }
+  },
+  "paired": {
+    "all": {
+      "n": 192,
+      "tasks": 96,
+      "estimate": 0.046875,
+      "boot95": [
+        0.005208333333333333,
+        0.08854166666666667
+      ],
+      "signflip_p": 0.049041748046875
+    },
+    "ru": {
+      "n": 96,
+      "tasks": 96,
+      "estimate": 0.09375,
+      "boot95": [
+        0.010416666666666666,
+        0.17708333333333334
+      ],
+      "signflip_p": 0.049041748046875
+    },
+    "en": {
+      "n": 96,
+      "tasks": 96,
+      "estimate": 0.0,
+      "boot95": [
+        0.0,
+        0.0
+      ],
+      "signflip_p": 1.0
+    }
+  },
+  "discordant": [
+    13,
+    4
+  ],
+  "mcnemar": 0.049041748046875,
+  "price_bootstrap": {
+    "samples": 20000,
+    "seed": 41052,
+    "strata": "family",
+    "unit": "item_id with both languages",
+    "nonpositive_den": 45,
+    "conditional_percentile95": [
+      0.1111111111111111,
+      1.1
+    ],
+    "inverted95_positive_axis": [
+      [
+        0.1111111111111111,
+        1.1111111111111112
+      ]
+    ]
+  },
+  "pilot": {
+    "GigaChat-2": {
+      "planned": 144,
+      "received": 144,
+      "parsed": 136,
+      "actual_models": [
+        "GigaChat-2:2.0.30.01"
+      ],
+      "complete": true,
+      "full_triples": 48,
+      "format_by_language": {
+        "ru": {
+          "responses": 72,
+          "bare_tag": 64
+        },
+        "en": {
+          "responses": 72,
+          "bare_tag": 18
+        }
+      },
+      "paired_errors": {
+        "both": 3,
+        "repeat_only": 12,
+        "swapped_only": 1,
+        "neither": 32
+      },
+      "policies": {
+        "repeat": {
+          "correct": 18,
+          "wrong": 15,
+          "disagree": 10,
+          "unparsed": 5,
+          "total": 48
+        },
+        "swapped": {
+          "correct": 10,
+          "wrong": 4,
+          "disagree": 29,
+          "unparsed": 5,
+          "total": 48
+        }
+      },
+      "wrong_difference": {
+        "n": 48,
+        "tasks": 24,
+        "estimate": 0.22916666666666666,
+        "boot95": [
+          0.10416666666666667,
+          0.3541666666666667
+        ],
+        "signflip_p": 0.009765625
+      },
+      "all_tags": {
+        "n": 43,
+        "repeat_agree": 33,
+        "swapped_agree": 14
+      },
+      "strata": [
+        {
+          "family": "BBH",
+          "language": "en",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "disagree": 3,
+              "correct": 3
+            },
+            "swapped": {
+              "disagree": 3,
+              "correct": 3
+            }
+          }
+        },
+        {
+          "family": "BBH",
+          "language": "ru",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "unparsed": 3,
+              "correct": 3
+            },
+            "swapped": {
+              "unparsed": 3,
+              "correct": 2,
+              "disagree": 1
+            }
+          }
+        },
+        {
+          "family": "Код",
+          "language": "en",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 4,
+              "wrong": 2
+            },
+            "swapped": {
+              "disagree": 6
+            }
+          }
+        },
+        {
+          "family": "Код",
+          "language": "ru",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 3,
+              "wrong": 3
+            },
+            "swapped": {
+              "disagree": 5,
+              "correct": 1
+            }
+          }
+        },
+        {
+          "family": "Кэш",
+          "language": "en",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 1,
+              "disagree": 4,
+              "wrong": 1
+            },
+            "swapped": {
+              "correct": 2,
+              "disagree": 3,
+              "wrong": 1
+            }
+          }
+        },
+        {
+          "family": "Кэш",
+          "language": "ru",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "wrong": 3,
+              "correct": 3
+            },
+            "swapped": {
+              "disagree": 5,
+              "correct": 1
+            }
+          }
+        },
+        {
+          "family": "Порядок",
+          "language": "en",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "disagree": 2,
+              "correct": 1,
+              "wrong": 3
+            },
+            "swapped": {
+              "disagree": 4,
+              "correct": 1,
+              "wrong": 1
+            }
+          }
+        },
+        {
+          "family": "Порядок",
+          "language": "ru",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "wrong": 3,
+              "unparsed": 2,
+              "disagree": 1
+            },
+            "swapped": {
+              "wrong": 2,
+              "disagree": 2,
+              "unparsed": 2
+            }
+          }
+        }
+      ]
+    },
+    "qwen3.8-flash": {
+      "planned": 144,
+      "received": 144,
+      "parsed": 63,
+      "actual_models": [
+        "qwen3.8-flash"
+      ],
+      "complete": true,
+      "full_triples": 48,
+      "format_by_language": {
+        "ru": {
+          "responses": 72,
+          "bare_tag": 30
+        },
+        "en": {
+          "responses": 72,
+          "bare_tag": 13
+        }
+      },
+      "paired_errors": {
+        "both": 0,
+        "repeat_only": 0,
+        "swapped_only": 0,
+        "neither": 48
+      },
+      "policies": {
+        "repeat": {
+          "correct": 12,
+          "wrong": 0,
+          "disagree": 0,
+          "unparsed": 36,
+          "total": 48
+        },
+        "swapped": {
+          "correct": 10,
+          "wrong": 0,
+          "disagree": 0,
+          "unparsed": 38,
+          "total": 48
+        }
+      },
+      "wrong_difference": {
+        "n": 48,
+        "tasks": 24,
+        "estimate": 0.0,
+        "boot95": [
+          0.0,
+          0.0
+        ],
+        "signflip_p": 1.0
+      },
+      "all_tags": {
+        "n": 7,
+        "repeat_agree": 7,
+        "swapped_agree": 7
+      },
+      "strata": [
+        {
+          "family": "BBH",
+          "language": "en",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 4,
+              "unparsed": 2
+            },
+            "swapped": {
+              "correct": 4,
+              "unparsed": 2
+            }
+          }
+        },
+        {
+          "family": "BBH",
+          "language": "ru",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "unparsed": 3,
+              "correct": 3
+            },
+            "swapped": {
+              "unparsed": 5,
+              "correct": 1
+            }
+          }
+        },
+        {
+          "family": "Код",
+          "language": "en",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 3,
+              "unparsed": 3
+            },
+            "swapped": {
+              "correct": 3,
+              "unparsed": 3
+            }
+          }
+        },
+        {
+          "family": "Код",
+          "language": "ru",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "unparsed": 6
+            },
+            "swapped": {
+              "unparsed": 6
+            }
+          }
+        },
+        {
+          "family": "Кэш",
+          "language": "en",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "unparsed": 5,
+              "correct": 1
+            },
+            "swapped": {
+              "unparsed": 6
+            }
+          }
+        },
+        {
+          "family": "Кэш",
+          "language": "ru",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "unparsed": 6
+            },
+            "swapped": {
+              "correct": 1,
+              "unparsed": 5
+            }
+          }
+        },
+        {
+          "family": "Порядок",
+          "language": "en",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "unparsed": 6
+            },
+            "swapped": {
+              "unparsed": 6
+            }
+          }
+        },
+        {
+          "family": "Порядок",
+          "language": "ru",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 1,
+              "unparsed": 5
+            },
+            "swapped": {
+              "unparsed": 5,
+              "correct": 1
+            }
+          }
+        }
+      ]
+    },
+    "deepseek-v4.1-flash-1017": {
+      "planned": 144,
+      "received": 144,
+      "parsed": 123,
+      "actual_models": [
+        "deepseek-v4.1-flash-1017"
+      ],
+      "complete": true,
+      "full_triples": 48,
+      "format_by_language": {
+        "ru": {
+          "responses": 72,
+          "bare_tag": 51
+        },
+        "en": {
+          "responses": 72,
+          "bare_tag": 3
+        }
+      },
+      "paired_errors": {
+        "both": 0,
+        "repeat_only": 0,
+        "swapped_only": 0,
+        "neither": 48
+      },
+      "policies": {
+        "repeat": {
+          "correct": 37,
+          "wrong": 0,
+          "disagree": 0,
+          "unparsed": 11,
+          "total": 48
+        },
+        "swapped": {
+          "correct": 35,
+          "wrong": 0,
+          "disagree": 0,
+          "unparsed": 13,
+          "total": 48
+        }
+      },
+      "wrong_difference": {
+        "n": 48,
+        "tasks": 24,
+        "estimate": 0.0,
+        "boot95": [
+          0.0,
+          0.0
+        ],
+        "signflip_p": 1.0
+      },
+      "all_tags": {
+        "n": 32,
+        "repeat_agree": 32,
+        "swapped_agree": 32
+      },
+      "strata": [
+        {
+          "family": "BBH",
+          "language": "en",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 6
+            },
+            "swapped": {
+              "correct": 6
+            }
+          }
+        },
+        {
+          "family": "BBH",
+          "language": "ru",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 6
+            },
+            "swapped": {
+              "correct": 5,
+              "unparsed": 1
+            }
+          }
+        },
+        {
+          "family": "Код",
+          "language": "en",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 5,
+              "unparsed": 1
+            },
+            "swapped": {
+              "correct": 5,
+              "unparsed": 1
+            }
+          }
+        },
+        {
+          "family": "Код",
+          "language": "ru",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 5,
+              "unparsed": 1
+            },
+            "swapped": {
+              "correct": 6
+            }
+          }
+        },
+        {
+          "family": "Кэш",
+          "language": "en",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 4,
+              "unparsed": 2
+            },
+            "swapped": {
+              "correct": 4,
+              "unparsed": 2
+            }
+          }
+        },
+        {
+          "family": "Кэш",
+          "language": "ru",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 2,
+              "unparsed": 4
+            },
+            "swapped": {
+              "unparsed": 6
+            }
+          }
+        },
+        {
+          "family": "Порядок",
+          "language": "en",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 4,
+              "unparsed": 2
+            },
+            "swapped": {
+              "correct": 5,
+              "unparsed": 1
+            }
+          }
+        },
+        {
+          "family": "Порядок",
+          "language": "ru",
+          "n": 6,
+          "policies": {
+            "repeat": {
+              "correct": 5,
+              "unparsed": 1
+            },
+            "swapped": {
+              "correct": 4,
+              "unparsed": 2
+            }
+          }
+        }
+      ]
+    }
+  },
+  "hashes": {
+    "results/confirmation-v1/answers.jsonl": "e94773e7d404d70c2fcddfad0cbe0514d50a643492866c6ec8f46297cd336681",
+    "results/confirmation-v1/cases.json": "d9c4cedec4f0367b61de228ce9c2a9bc61d1eb9bd50e0d8dddbbaac69edef48b",
+    "results/confirmation-v1/gold.json": "ec43e5bdb4bc266123d068a34b3c6085749f1a345132e0adc5537acb0d6a60c8",
+    "results/confirmation-v1/plan.json": "c32574574e2761970792bba69b0b7370da113e5edab2ef4de6ad9c4ee3c6caad",
+    "results/study/answers.jsonl": "58dc7e609f81220b277cbb57e6b0bb9b6ab587ad96fe62960d18f5566056d66a",
+    "results/study/plan.json": "cb2a119f5adcf37ecd06bcee5a19b15a5327c30a2e63686a416067fb50ee716f"
+  }
+}

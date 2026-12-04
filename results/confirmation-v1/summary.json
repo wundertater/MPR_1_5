@@ -1,0 +1,189 @@
+{
+  "models": {
+    "GigaChat-3-Ultra": {
+      "planned": 576,
+      "received": 576,
+      "parsed": 576,
+      "actual_models": [
+        "GigaChat-3-Ultra:32.9.16.9"
+      ],
+      "complete": true,
+      "full_triples": 192,
+      "format_by_language": {
+        "en": {
+          "responses": 288,
+          "bare_tag": 0
+        },
+        "ru": {
+          "responses": 288,
+          "bare_tag": 237
+        }
+      },
+      "paired_errors": {
+        "both": 7,
+        "repeat_only": 13,
+        "swapped_only": 4,
+        "neither": 168
+      },
+      "policies": {
+        "repeat": {
+          "correct": 145,
+          "wrong": 20,
+          "disagree": 27,
+          "unparsed": 0,
+          "total": 192
+        },
+        "swapped": {
+          "correct": 137,
+          "wrong": 11,
+          "disagree": 44,
+          "unparsed": 0,
+          "total": 192
+        }
+      },
+      "wrong_difference": {
+        "n": 192,
+        "tasks": 96,
+        "estimate": 0.046875,
+        "boot95": [
+          0.005208333333333333,
+          0.08854166666666667
+        ],
+        "signflip_p": 0.049041748046875
+      },
+      "all_tags": {
+        "n": 192,
+        "repeat_agree": 165,
+        "swapped_agree": 148
+      },
+      "strata": [
+        {
+          "family": "assignment",
+          "language": "en",
+          "n": 24,
+          "policies": {
+            "repeat": {
+              "correct": 24
+            },
+            "swapped": {
+              "correct": 24
+            }
+          }
+        },
+        {
+          "family": "assignment",
+          "language": "ru",
+          "n": 24,
+          "policies": {
+            "repeat": {
+              "correct": 13,
+              "disagree": 6,
+              "wrong": 5
+            },
+            "swapped": {
+              "disagree": 16,
+              "correct": 7,
+              "wrong": 1
+            }
+          }
+        },
+        {
+          "family": "portfolio",
+          "language": "en",
+          "n": 24,
+          "policies": {
+            "repeat": {
+              "correct": 24
+            },
+            "swapped": {
+              "correct": 24
+            }
+          }
+        },
+        {
+          "family": "portfolio",
+          "language": "ru",
+          "n": 24,
+          "policies": {
+            "repeat": {
+              "wrong": 4,
+              "disagree": 9,
+              "correct": 11
+            },
+            "swapped": {
+              "disagree": 13,
+              "correct": 9,
+              "wrong": 2
+            }
+          }
+        },
+        {
+          "family": "route",
+          "language": "en",
+          "n": 24,
+          "policies": {
+            "repeat": {
+              "correct": 24
+            },
+            "swapped": {
+              "correct": 24
+            }
+          }
+        },
+        {
+          "family": "route",
+          "language": "ru",
+          "n": 24,
+          "policies": {
+            "repeat": {
+              "correct": 14,
+              "wrong": 7,
+              "disagree": 3
+            },
+            "swapped": {
+              "correct": 15,
+              "wrong": 5,
+              "disagree": 4
+            }
+          }
+        },
+        {
+          "family": "schedule",
+          "language": "en",
+          "n": 24,
+          "policies": {
+            "repeat": {
+              "correct": 22,
+              "disagree": 2
+            },
+            "swapped": {
+              "correct": 23,
+              "disagree": 1
+            }
+          }
+        },
+        {
+          "family": "schedule",
+          "language": "ru",
+          "n": 24,
+          "policies": {
+            "repeat": {
+              "correct": 13,
+              "wrong": 4,
+              "disagree": 7
+            },
+            "swapped": {
+              "correct": 11,
+              "wrong": 3,
+              "disagree": 10
+            }
+          }
+        }
+      ]
+    }
+  },
+  "source_sha256": {
+    "plan.json": "c32574574e2761970792bba69b0b7370da113e5edab2ef4de6ad9c4ee3c6caad",
+    "answers.jsonl": "e94773e7d404d70c2fcddfad0cbe0514d50a643492866c6ec8f46297cd336681"
+  }
+}
